@@ -1,0 +1,420 @@
+rm -rf mlog/
+mkdir -p mlog/relay mlog/client
+Running interop tests...
+  Relay:  ghcr.io/englishm/moq-interop-runner-xquic-relay:latest
+  Client: ghcr.io/englishm/moq-interop-runner-moq-dev-js-client:latest
+  URL:    https://relay:4443
+time="2026-11-29T10:13:10Z" level=warning msg="The \"PORT\" variable is not set. Defaulting to a blank string."
+time="2026-11-29T10:13:10Z" level=warning msg="The \"PORT\" variable is not set. Defaulting to a blank string."
+time="2026-11-29T10:13:10Z" level=warning msg="The \"PORT\" variable is not set. Defaulting to a blank string."
+time="2026-11-29T10:13:10Z" level=warning msg="The \"HEX\" variable is not set. Defaulting to a blank string."
+time="2026-11-29T10:13:10Z" level=warning msg="The \"HEX\" variable is not set. Defaulting to a blank string."
+ Container runner-upstream-test-client-1 Recreate 
+ Container runner-upstream-test-client-1 Recreated 
+Attaching to relay-1, test-client-1
+ Container runner-upstream-relay-1 Starting 
+ Container runner-upstream-relay-1 Started 
+ Container runner-upstream-relay-1 Waiting 
+relay-1  | relay server moqt-22 transport=dual UDP/4443
+ Container runner-upstream-relay-1 Healthy 
+ Container runner-upstream-test-client-1 Starting 
+ Container runner-upstream-test-client-1 Started 
+test-client-1  | TAP version 14
+test-client-1  | # moq-dev-js-client v0.1.0 (@moq/net 0.4.7)
+test-client-1  | # Relay: https://relay:4443
+test-client-1  | 1..8
+test-client-1  | https://relay:4443/ connected via WebTransport
+test-client-1  | https://relay:4443/ negotiated ALPN: moqt-22
+relay-1        | [2026/11/29 10:13:16 604318] [report] |scid:01390d00ecb58e25|xqc_h3_request_destroy|stream_id:0|close_msg:finished|err:0|rcvd_bdy_sz:7|snd_bdy_sz:0|rcvd_hdr_sz:249|snd_hdr_sz:30|create:1795947196519901|blkd:0|nblkd:0|hdr_b:2|hdr_e:11|bdy_b:5188|fin:5186|recv_end:5191|hrd_send:44|bdy_send:5204|fin_send:5228|fin_ack:5258|last_send:5228|last_recv:5250|mp_state:0|path_info:(1,0,0/0/0/a/0,26,233,0,0,1)#0-2-2-26-233-180-2|comp_hdr_s:22|comp_hdr_r:221|fst_fin_snd:5228|sched_blk:0|sched_blk_time:0|cwnd_blk:0|cwnd_blk_time:0|pacing_blk:0|pacing_blk_time:0|begin_state:(0,16,0,0,69989,139979,0)|end_state:(0,16,0,0,83363,166727,0)|is_fec_protected:0|fec_reco_pkt_cnt:0|fec_block_size_mode:0|fst_rpr_ts:0|last_rpr_ts:0|fec_fin_delay:0|external_stream_info:{}|fastpath:0|
+relay-1        | [2026/11/29 10:13:16 626434] [error] |scid:01390d00ecb58e25|xqc_process_conn_close_frame|with err:0x52e4a40fa8db|
+relay-1        | [2026/11/29 10:13:16 626441] [error] |scid:01390d00ecb58e25|xqc_process_conn_close_frame|conn:00005CA5F727A0E0|err:0x52e4a40fa8db|l-0.0.0.0-4443-01390d00ecb58e25 p-172.18.0.3-50286-d2ef011e4977cb7c|
+test-client-1  | ok 1 - setup-only
+test-client-1  |   ---
+test-client-1  |   duration_ms: 196
+test-client-1  |   ...
+test-client-1  | https://relay:4443/ connected via WebTransport
+test-client-1  | https://relay:4443/ negotiated ALPN: moqt-22
+relay-1        | [2026/11/29 10:13:16 706857] [report] |scid:01390d00ecb58e25|xqc_conn_destroy|00005CA5F727A0E0|has_0rtt:0|0rtt_accept:0|token_ok:0|handshake_time:1287|first_send_delay:1500|conn_persist:188419|keyupdate_cnt:0|err:0x52e4a40fa8db|close_msg:remote error|l-0.0.0.0-4443-01390d00ecb58e25 p-172.18.0.3-50286-d2ef011e4977cb7c|hsk_recv:965|close_recv:107996|close_send:108026|last_recv:107975|last_send:108026|mp_enable:0|create:1|validated:1|active:1|path_info:0/0/0/a/0,1,1,1,0,0,0,0,0,0,0,25,23,20,71,0,299,i0,4,22,31,4,16,6,0,4,33,42,40004,17,107,0,4,31,40,80,15,6,0,4,35,40000,24,108,4,19,10,18,6,4,20,80,19,6,0-2,0-2,0-0,0-0,0-0,0-0,0-3548,0-9025,0-19,0-20,0-0,0-0,0-0,0-0,0-0,0-0,0-0,0-0|alpn:h3|rebind_count:0|rebind_valid:0|rtx_pkt:0|tlp_pkt:0|snd_pkt:19|spurious_loss:0|detected_loss:0|max_pto:0|finished_streams:1|cli_bidi_s:1|svr_bidi_s:0|fec_exist:0|fec_ensch:NO_FEC|fec_desch:NO_FEC|fec_neg_fail:0|fec_mp_mode:NO_FEC|send_fec_pkts:0|recovered_fec_num:0|max_po_size:1200|max_probing_size:1420|ppo_size:1420|ext_conn_info:{"common": "0,0,0,0,0",}|max_acked_po_size:1200|enable_pmtud:0|avg_closed_time:0|passive_bidi_s_max:1|
+relay-1        | [2026/11/29 10:13:17 232350] [error] |scid:60e36ce382f7b2d2|xqc_process_conn_close_frame|with err:0x52e4a40fa8db|
+relay-1        | [2026/11/29 10:13:17 232358] [error] |scid:60e36ce382f7b2d2|xqc_process_conn_close_frame|conn:00005CA5F72B6A40|err:0x52e4a40fa8db|l-0.0.0.0-4443-60e36ce382f7b2d2 p-172.18.0.3-38417-f1c912cc3fa7ebde|
+test-client-1  | ok 2 - announce-only
+test-client-1  |   ---
+test-client-1  |   duration_ms: 607
+test-client-1  |   ...
+test-client-1  | https://relay:4443/ connected via WebTransport
+test-client-1  | https://relay:4443/ negotiated ALPN: moqt-22
+relay-1        | [2026/11/29 10:13:17 281251] [report] |scid:60e36ce382f7b2d2|xqc_h3_request_destroy|stream_id:0|close_msg:finished|err:-1542477605|rcvd_bdy_sz:7|snd_bdy_sz:0|rcvd_hdr_sz:249|snd_hdr_sz:30|create:1795947196629383|blkd:0|nblkd:0|hdr_b:2|hdr_e:8|bdy_b:501520|fin:501518|recv_end:501522|hrd_send:31|bdy_send:501538|fin_send:501588|fin_ack:501626|last_send:602995|last_recv:602949|mp_state:0|path_info:(1,0,0/0/0/a/0,26,233,0,0,0)#0-2-2-26-233-2514-2|comp_hdr_s:22|comp_hdr_r:221|fst_fin_snd:501588|sched_blk:0|sched_blk_time:0|cwnd_blk:0|cwnd_blk_time:0|pacing_blk:0|pacing_blk_time:0|begin_state:(0,16,0,0,95246,190493,0)|end_state:(0,16,0,0,5918,11837,2)|is_fec_protected:0|fec_reco_pkt_cnt:0|fec_block_size_mode:0|fst_rpr_ts:0|last_rpr_ts:0|fec_fin_delay:0|external_stream_info:{}|fastpath:0|
+relay-1        | [2026/11/29 10:13:17 374993] [report] |scid:60e36ce382f7b2d2|xqc_conn_destroy|00005CA5F72B6A40|has_0rtt:0|0rtt_accept:0|token_ok:0|handshake_time:922|first_send_delay:1100|conn_persist:746685|keyupdate_cnt:0|err:0x52e4a40fa8db|close_msg:remote error|l-0.0.0.0-4443-60e36ce382f7b2d2 p-172.18.0.3-38417-f1c912cc3fa7ebde|hsk_recv:681|close_recv:604042|close_send:604070|last_recv:604024|last_send:604070|mp_enable:0|create:1|validated:1|active:1|path_info:0/0/0/a/0,1,1,1,0,0,0,0,0,0,0,32,29,26,75,0,325,i0,4,22,31,4,22,502,0,4,33,42,40004,23,604,0,4,22,31,4,21,502,0,4,19,4,29,527,4,35,40000,30,604,4,20,80,28,502,0-2,0-2,0-0,0-0,0-0,0-2,0-3788,0-9244,0-22,0-26,0-0,0-0,0-0,0-0,0-0,0-0,0-0,0-0|alpn:h3|rebind_count:0|rebind_valid:0|rtx_pkt:0|tlp_pkt:0|snd_pkt:22|spurious_loss:0|detected_loss:0|max_pto:0|finished_streams:1|cli_bidi_s:2|svr_bidi_s:0|fec_exist:0|fec_ensch:NO_FEC|fec_desch:NO_FEC|fec_neg_fail:0|fec_mp_mode:NO_FEC|send_fec_pkts:0|recovered_fec_num:0|max_po_size:1200|max_probing_size:1420|ppo_size:1420|ext_conn_info:{"common": "0,0,0,0,0",}|max_acked_po_size:1200|enable_pmtud:0|avg_closed_time:0|passive_bidi_s_max:2|
+relay-1        | [2026/11/29 10:13:18 037770] [error] |scid:94ed8598722b4e70|xqc_process_conn_close_frame|with err:0x52e4a40fa8db|
+relay-1        | [2026/11/29 10:13:18 037777] [error] |scid:94ed8598722b4e70|xqc_process_conn_close_frame|conn:00005CA5F727FE60|err:0x52e4a40fa8db|l-0.0.0.0-4443-94ed8598722b4e70 p-172.18.0.3-56414-7924c22e3dcd60d5|
+test-client-1  | ok 3 - publish-namespace-done
+test-client-1  |   ---
+test-client-1  |   duration_ms: 805
+test-client-1  |   ...
+test-client-1  | https://relay:4443/ connected via WebTransport
+test-client-1  | https://relay:4443/ negotiated ALPN: moqt-22
+test-client-1  | subscribe_namespace written: requestId=0
+relay-1        | [2026/11/29 10:13:18 042690] [report] |scid:94ed8598722b4e70|xqc_h3_request_destroy|stream_id:0|close_msg:finished|err:-1542477605|rcvd_bdy_sz:7|snd_bdy_sz:0|rcvd_hdr_sz:249|snd_hdr_sz:30|create:1795947197235034|blkd:0|nblkd:0|hdr_b:2|hdr_e:9|bdy_b:702218|fin:702216|recv_end:702221|hrd_send:31|bdy_send:702233|fin_send:702271|fin_ack:727470|last_send:802760|last_recv:802715|mp_state:0|path_info:(1,0,0/0/0/a/0,26,233,0,0,0)#0-2-2-26-233-3416-2|comp_hdr_s:22|comp_hdr_r:221|fst_fin_snd:702271|sched_blk:0|sched_blk_time:0|cwnd_blk:0|cwnd_blk_time:0|pacing_blk:0|pacing_blk_time:0|begin_state:(0,16,0,0,51474,102949,0)|end_state:(0,16,0,0,55080,110161,0)|is_fec_protected:0|fec_reco_pkt_cnt:0|fec_block_size_mode:0|fst_rpr_ts:0|last_rpr_ts:0|fec_fin_delay:0|external_stream_info:{}|fastpath:0|
+test-client-1  | https://relay:4443/ connected via WebTransport
+test-client-1  | https://relay:4443/ negotiated ALPN: moqt-22
+test-client-1  | announced: broadcast=moq-test/interop/subscribe-namespace-lifecycle/06d4c7d3a1d19c369cc54b7268f515fc active=true
+test-client-1  | announced: broadcast=moq-test/interop/subscribe-namespace-lifecycle/06d4c7d3a1d19c369cc54b7268f515fc active=false
+relay-1        | [2026/11/29 10:13:18 201765] [report] |scid:94ed8598722b4e70|xqc_conn_destroy|00005CA5F727FE60|has_0rtt:0|0rtt_accept:0|token_ok:0|handshake_time:900|first_send_delay:1109|conn_persist:967816|keyupdate_cnt:0|err:0x52e4a40fa8db|close_msg:remote error|l-0.0.0.0-4443-94ed8598722b4e70 p-172.18.0.3-56414-7924c22e3dcd60d5|hsk_recv:795|close_recv:803821|close_send:803845|last_recv:803800|last_send:803845|mp_enable:0|create:1|validated:1|active:1|path_info:0/0/0/a/0,1,1,1,0,0,0,0,0,0,0,32,30,29,75,0,325,i0,4,22,31,4,25,703,0,4,22,31,4,26,728,0,4,33,42,40004,27,803,0,4,19,4,26,728,4,35,40000,27,803,4,20,80,25,703,0-2,0-2,0-0,0-0,0-0,0-3,0-3802,0-9248,0-21,0-29,0-0,0-0,0-0,0-0,0-0,0-0,0-0,0-0|alpn:h3|rebind_count:0|rebind_valid:0|rtx_pkt:0|tlp_pkt:0|snd_pkt:21|spurious_loss:0|detected_loss:0|max_pto:0|finished_streams:1|cli_bidi_s:2|svr_bidi_s:0|fec_exist:0|fec_ensch:NO_FEC|fec_desch:NO_FEC|fec_neg_fail:0|fec_mp_mode:NO_FEC|send_fec_pkts:0|recovered_fec_num:0|max_po_size:1200|max_probing_size:1420|ppo_size:1420|ext_conn_info:{"common": "0,0,0,0,0",}|max_acked_po_size:1200|enable_pmtud:0|avg_closed_time:0|passive_bidi_s_max:2|
+relay-1        | [2026/11/29 10:13:18 233022] [report] |scid:087e0bb146b341f8|xqc_h3_request_destroy|stream_id:0|close_msg:finished|err:0|rcvd_bdy_sz:7|snd_bdy_sz:0|rcvd_hdr_sz:249|snd_hdr_sz:30|create:1795947198043198|blkd:0|nblkd:0|hdr_b:2|hdr_e:10|bdy_b:108566|fin:108565|recv_end:108569|hrd_send:36|bdy_send:108579|fin_send:108607|fin_ack:108639|last_send:133593|last_recv:108633|mp_state:0|path_info:(1,0,0/0/0/a/0,26,233,0,0,0)#0-2-2-26-233-281-2|comp_hdr_s:22|comp_hdr_r:221|fst_fin_snd:108607|sched_blk:0|sched_blk_time:0|cwnd_blk:0|cwnd_blk_time:0|pacing_blk:0|pacing_blk_time:0|begin_state:(0,16,0,0,77761,155523,0)|end_state:(0,16,0,0,53519,107039,0)|is_fec_protected:0|fec_reco_pkt_cnt:0|fec_block_size_mode:0|fst_rpr_ts:0|last_rpr_ts:0|fec_fin_delay:0|external_stream_info:{}|fastpath:0|
+relay-1        | [2026/11/29 10:13:18 253314] [error] |scid:087e0bb146b341f8|xqc_process_conn_close_frame|with err:0x52e4a40fa8db|
+relay-1        | [2026/11/29 10:13:18 253321] [error] |scid:087e0bb146b341f8|xqc_process_conn_close_frame|conn:00005CA5F72F2360|err:0x52e4a40fa8db|l-0.0.0.0-4443-087e0bb146b341f8 p-172.18.0.3-39075-2871b060f9e06457|
+relay-1        | [2026/11/29 10:13:18 334894] [report] |scid:087e0bb146b341f8|xqc_conn_destroy|00005CA5F72F2360|has_0rtt:0|0rtt_accept:0|token_ok:0|handshake_time:997|first_send_delay:1196|conn_persist:292864|keyupdate_cnt:0|err:0x52e4a40fa8db|close_msg:remote error|l-0.0.0.0-4443-087e0bb146b341f8 p-172.18.0.3-39075-2871b060f9e06457|hsk_recv:918|close_recv:211284|close_send:211311|last_recv:211267|last_send:211311|mp_enable:0|create:1|validated:1|active:1|path_info:0/0/0/a/0,1,1,1,0,0,0,0,0,0,0,30,26,24,75,0,388,i0,4,24,33,4,21,109,0,4,33,42,40004,22,211,0,4,37,46,84,20,109,0,4,20,80,26,109,4,21,4,27,134,4,35,40000,28,211,0-2,0-2,0-0,0-0,0-0,0-0,0-3732,0-9246,0-21,0-24,0-0,0-0,0-0,0-0,0-0,0-0,0-0,0-0|alpn:h3|rebind_count:0|rebind_valid:0|rtx_pkt:0|tlp_pkt:0|snd_pkt:21|spurious_loss:0|detected_loss:0|max_pto:0|finished_streams:1|cli_bidi_s:2|svr_bidi_s:0|fec_exist:0|fec_ensch:NO_FEC|fec_desch:NO_FEC|fec_neg_fail:0|fec_mp_mode:NO_FEC|send_fec_pkts:0|recovered_fec_num:0|max_po_size:1200|max_probing_size:1420|ppo_size:1420|ext_conn_info:{"common": "0,0,0,0,0",}|max_acked_po_size:1200|enable_pmtud:0|avg_closed_time:0|passive_bidi_s_max:2|
+relay-1        | [2026/11/29 10:13:18 354995] [error] |scid:65a38bc539d2362c|xqc_process_conn_close_frame|with err:0x52e4a40fa8db|
+relay-1        | [2026/11/29 10:13:18 355002] [error] |scid:65a38bc539d2362c|xqc_process_conn_close_frame|conn:00005CA5F72D4E10|err:0x52e4a40fa8db|l-0.0.0.0-4443-65a38bc539d2362c p-172.18.0.3-56698-2e8e18f4cb8f69b2|
+test-client-1  | ok 4 - subscribe-namespace-lifecycle
+test-client-1  |   ---
+test-client-1  |   duration_ms: 317
+test-client-1  |   test_spec_revision: 1
+test-client-1  |   ...
+test-client-1  | https://relay:4443/ connected via WebTransport
+test-client-1  | https://relay:4443/ negotiated ALPN: moqt-22
+relay-1        | [2026/11/29 10:13:18 357285] [report] |scid:65a38bc539d2362c|xqc_h3_request_destroy|stream_id:0|close_msg:finished|err:-1542477605|rcvd_bdy_sz:7|snd_bdy_sz:0|rcvd_hdr_sz:249|snd_hdr_sz:30|create:1795947198039899|blkd:0|nblkd:0|hdr_b:1|hdr_e:7|bdy_b:213531|fin:213529|recv_end:213534|hrd_send:29|bdy_send:213552|fin_send:213596|fin_ack:238843|last_send:315124|last_recv:315079|mp_state:0|path_info:(1,0,0/0/0/a/0,26,233,0,0,0)#0-2-2-26-233-3259-2|comp_hdr_s:22|comp_hdr_r:221|fst_fin_snd:213596|sched_blk:0|sched_blk_time:0|cwnd_blk:0|cwnd_blk_time:0|pacing_blk:0|pacing_blk_time:0|begin_state:(0,16,0,0,92509,185019,0)|end_state:(0,17,0,0,137136,274272,0)|is_fec_protected:0|fec_reco_pkt_cnt:0|fec_block_size_mode:0|fst_rpr_ts:0|last_rpr_ts:0|fec_fin_delay:0|external_stream_info:{}|fastpath:0|
+test-client-1  | subscribe start: id=2 broadcast=nonexistent/namespace track=test-track
+test-client-1  | subscribe_namespace written: requestId=0
+test-client-1  | subscribe written: id=2 broadcast=nonexistent/namespace track=test-track
+test-client-1  | subscribe error: id=2 broadcast=nonexistent/namespace track=test-track error=SUBSCRIBE error: does_not_exist (code=16) 
+relay-1        | [2026/11/29 10:13:18 516694] [report] |scid:65a38bc539d2362c|xqc_conn_destroy|00005CA5F72D4E10|has_0rtt:0|0rtt_accept:0|token_ok:0|handshake_time:866|first_send_delay:1041|conn_persist:477814|keyupdate_cnt:0|err:0x52e4a40fa8db|close_msg:remote error|l-0.0.0.0-4443-65a38bc539d2362c p-172.18.0.3-56698-2e8e18f4cb8f69b2|hsk_recv:599|close_recv:316115|close_send:316143|last_recv:316098|last_send:316143|mp_enable:0|create:1|validated:1|active:1|path_info:0/0/0/a/0,1,1,1,0,0,0,0,0,0,0,32,30,27,83,0,388,i0,4,22,31,4,22,214,0,4,22,31,4,23,239,0,4,33,42,40004,24,316,0,4,19,4,28,239,4,35,40000,29,316,4,20,80,27,214,0-2,0-2,0-0,0-0,0-0,0-3,0-3799,0-9343,0-23,0-27,0-0,0-0,0-0,0-0,0-0,0-0,0-0,0-0|alpn:h3|rebind_count:0|rebind_valid:0|rtx_pkt:0|tlp_pkt:0|snd_pkt:23|spurious_loss:0|detected_loss:0|max_pto:0|finished_streams:1|cli_bidi_s:2|svr_bidi_s:0|fec_exist:0|fec_ensch:NO_FEC|fec_desch:NO_FEC|fec_neg_fail:0|fec_mp_mode:NO_FEC|send_fec_pkts:0|recovered_fec_num:0|max_po_size:1200|max_probing_size:1420|ppo_size:1420|ext_conn_info:{"common": "0,0,0,0,0",}|max_acked_po_size:1200|enable_pmtud:0|avg_closed_time:0|passive_bidi_s_max:2|
+test-client-1  | subscribe_namespace error: session error: connection error: closed
+test-client-1  | broadcast discovery failed; broadcasts resolve on request only. 172 |         if (!this.#reader) {
+test-client-1  | 173 |             return false;
+test-client-1  | 174 |         }
+test-client-1  | 175 |         // Every read of this stream funnels through here, so decoding the peer's reset code
+test-client-1  | 176 |         // once is enough to keep the raw transport error out of every caller (and every app).
+test-client-1  | 177 |         const result = await this.#reader.read().catch((err) => {
+test-client-1  |                                                        ^
+test-client-1  | error: session error: connection error: closed
+test-client-1  |  code: "GenericFailure"
+test-client-1  | 
+test-client-1  |       at async #fill (/app/node_modules/@moq/net/stream.js:177:50)
+test-client-1  |       at async done (/app/node_modules/@moq/net/stream.js:343:29)
+test-client-1  |       at async <anonymous> (/app/node_modules/@moq/net/ietf/subscriber.js:278:58)
+test-client-1  | 
+relay-1        | [2026/11/29 10:13:18 742400] [report] |scid:a3c246f6e6eab5ee|xqc_h3_request_destroy|stream_id:0|close_msg:finished|err:0|rcvd_bdy_sz:7|snd_bdy_sz:0|rcvd_hdr_sz:249|snd_hdr_sz:30|create:1795947198356951|blkd:0|nblkd:0|hdr_b:2|hdr_e:7|bdy_b:306167|fin:306165|recv_end:306169|hrd_send:28|bdy_send:306184|fin_send:306237|fin_ack:306298|last_send:306471|last_recv:306428|mp_state:0|path_info:(1,0,0/0/0/a/0,26,233,0,0,0)#0-2-2-26-233-110-2|comp_hdr_s:22|comp_hdr_r:221|fst_fin_snd:306237|sched_blk:0|sched_blk_time:0|cwnd_blk:0|cwnd_blk_time:0|pacing_blk:0|pacing_blk_time:0|begin_state:(0,16,0,0,109514,219029,0)|end_state:(0,17,0,0,144125,288251,0)|is_fec_protected:0|fec_reco_pkt_cnt:0|fec_block_size_mode:0|fst_rpr_ts:0|last_rpr_ts:0|fec_fin_delay:0|external_stream_info:{}|fastpath:0|
+relay-1        | [2026/11/29 10:13:18 763838] [error] |scid:a3c246f6e6eab5ee|xqc_process_conn_close_frame|with err:0x52e4a40fa8db|
+relay-1        | [2026/11/29 10:13:18 763848] [error] |scid:a3c246f6e6eab5ee|xqc_process_conn_close_frame|conn:00005CA5F72945D0|err:0x52e4a40fa8db|l-0.0.0.0-4443-a3c246f6e6eab5ee p-172.18.0.3-47068-c2b06b3a89122850|
+test-client-1  | ok 5 - subscribe-error
+test-client-1  |   ---
+test-client-1  |   duration_ms: 408
+test-client-1  |   ...
+test-client-1  | https://relay:4443/ connected via WebTransport
+test-client-1  | https://relay:4443/ negotiated ALPN: moqt-22
+relay-1        | [2026/11/29 10:13:18 843970] [report] |scid:a3c246f6e6eab5ee|xqc_conn_destroy|00005CA5F72945D0|has_0rtt:0|0rtt_accept:0|token_ok:0|handshake_time:806|first_send_delay:955|conn_persist:487952|keyupdate_cnt:0|err:0x52e4a40fa8db|close_msg:remote error|l-0.0.0.0-4443-a3c246f6e6eab5ee p-172.18.0.3-47068-c2b06b3a89122850|hsk_recv:586|close_recv:407820|close_send:407852|last_recv:407798|last_send:407852|mp_enable:0|create:1|validated:1|active:1|path_info:0/0/0/a/0,1,1,1,0,0,0,0,0,0,0,35,35,32,81,0,359,i0,4,28,37,8,29,307,0,4,33,42,40004,30,407,0,4,22,31,4,28,307,0,4,18,4,27,307,4,35,40000,28,407,4,20,80,26,307,0-2,0-2,0-0,0-0,0-0,0-0,0-3906,0-9469,0-23,0-32,0-0,0-0,0-0,0-0,0-0,0-0,0-0,0-0|alpn:h3|rebind_count:0|rebind_valid:0|rtx_pkt:0|tlp_pkt:0|snd_pkt:23|spurious_loss:0|detected_loss:0|max_pto:0|finished_streams:1|cli_bidi_s:3|svr_bidi_s:0|fec_exist:0|fec_ensch:NO_FEC|fec_desch:NO_FEC|fec_neg_fail:0|fec_mp_mode:NO_FEC|send_fec_pkts:0|recovered_fec_num:0|max_po_size:1200|max_probing_size:1420|ppo_size:1420|ext_conn_info:{"common": "0,0,0,0,0",}|max_acked_po_size:1200|enable_pmtud:0|avg_closed_time:0|passive_bidi_s_max:3|
+test-client-1  | https://relay:4443/ connected via WebTransport
+test-client-1  | https://relay:4443/ negotiated ALPN: moqt-22
+test-client-1  | subscribe_namespace written: requestId=0
+test-client-1  | announced: broadcast=moq-test/interop active=true
+test-client-1  | subscribe start: id=2 broadcast=moq-test/interop track=test-track
+test-client-1  | subscribe written: id=2 broadcast=moq-test/interop track=test-track
+test-client-1  | publish ok: broadcast=moq-test/interop track=test-track
+test-client-1  | subscribe ok: id=2 broadcast=moq-test/interop track=test-track
+test-client-1  | publish done: broadcast=moq-test/interop track=test-track
+test-client-1  | publish error: broadcast=moq-test/interop track=test-track error=session error: connection error: closed
+test-client-1  | subscribe error: id=2 broadcast=moq-test/interop track=test-track error=RESET_STREAM: 3
+test-client-1  | announced: broadcast=moq-test/interop active=false
+relay-1        | [2026/11/29 10:13:19 155447] [report] |scid:4deb4e5a705ed44a|xqc_h3_request_destroy|stream_id:0|close_msg:finished|err:0|rcvd_bdy_sz:7|snd_bdy_sz:0|rcvd_hdr_sz:249|snd_hdr_sz:30|create:1795947198766817|blkd:0|nblkd:0|hdr_b:2|hdr_e:7|bdy_b:308930|fin:308928|recv_end:308932|hrd_send:28|bdy_send:308963|fin_send:309027|fin_ack:309092|last_send:309066|last_recv:309086|mp_state:0|path_info:(1,0,0/0/0/a/0,26,233,0,0,0)#0-2-2-26-233-206-2|comp_hdr_s:22|comp_hdr_r:221|fst_fin_snd:309027|sched_blk:0|sched_blk_time:0|cwnd_blk:0|cwnd_blk_time:0|pacing_blk:0|pacing_blk_time:0|begin_state:(0,16,0,0,99985,199970,0)|end_state:(0,17,0,0,74598,149196,0)|is_fec_protected:0|fec_reco_pkt_cnt:0|fec_block_size_mode:0|fst_rpr_ts:0|last_rpr_ts:0|fec_fin_delay:0|external_stream_info:{}|fastpath:0|
+relay-1        | [2026/11/29 10:13:19 176772] [error] |scid:4deb4e5a705ed44a|xqc_process_conn_close_frame|with err:0x52e4a40fa8db|
+relay-1        | [2026/11/29 10:13:19 176780] [error] |scid:4deb4e5a705ed44a|xqc_process_conn_close_frame|conn:00005CA5F72E4860|err:0x52e4a40fa8db|l-0.0.0.0-4443-4deb4e5a705ed44a p-172.18.0.3-44971-90195879fb4c4e41|
+test-client-1  | subscribe_namespace error: session error: connection error: closed
+test-client-1  | broadcast discovery failed; broadcasts resolve on request only. 172 |         if (!this.#reader) {
+test-client-1  | 173 |             return false;
+test-client-1  | 174 |         }
+test-client-1  | 175 |         // Every read of this stream funnels through here, so decoding the peer's reset code
+test-client-1  | 176 |         // once is enough to keep the raw transport error out of every caller (and every app).
+test-client-1  | 177 |         const result = await this.#reader.read().catch((err) => {
+test-client-1  |                                                        ^
+test-client-1  | error: session error: connection error: closed
+test-client-1  |  code: "GenericFailure"
+test-client-1  | 
+test-client-1  |       at async #fill (/app/node_modules/@moq/net/stream.js:177:50)
+test-client-1  |       at async done (/app/node_modules/@moq/net/stream.js:343:29)
+test-client-1  |       at async <anonymous> (/app/node_modules/@moq/net/ietf/subscriber.js:278:58)
+test-client-1  | 
+relay-1        | [2026/11/29 10:13:19 256299] [report] |scid:5803d6da4a5466c2|xqc_h3_request_destroy|stream_id:0|close_msg:finished|err:0|rcvd_bdy_sz:7|snd_bdy_sz:0|rcvd_hdr_sz:249|snd_hdr_sz:30|create:1795947199069292|blkd:0|nblkd:0|hdr_b:2|hdr_e:8|bdy_b:107802|fin:107800|recv_end:107804|hrd_send:30|bdy_send:107819|fin_send:107861|fin_ack:107902|last_send:108022|last_recv:107980|mp_state:0|path_info:(1,0,0/0/0/a/0,26,233,0,0,0)#0-2-2-26-233-116-2|comp_hdr_s:22|comp_hdr_r:221|fst_fin_snd:107861|sched_blk:0|sched_blk_time:0|cwnd_blk:0|cwnd_blk_time:0|pacing_blk:0|pacing_blk_time:0|begin_state:(0,16,0,0,90947,181894,0)|end_state:(0,17,0,0,132449,264898,0)|is_fec_protected:0|fec_reco_pkt_cnt:0|fec_block_size_mode:0|fst_rpr_ts:0|last_rpr_ts:0|fec_fin_delay:0|external_stream_info:{}|fastpath:0|
+relay-1        | [2026/11/29 10:13:19 256323] [report] |scid:4deb4e5a705ed44a|xqc_conn_destroy|00005CA5F72E4860|has_0rtt:0|0rtt_accept:0|token_ok:0|handshake_time:801|first_send_delay:948|conn_persist:490432|keyupdate_cnt:0|err:0x52e4a40fa8db|close_msg:remote error|l-0.0.0.0-4443-4deb4e5a705ed44a p-172.18.0.3-44971-90195879fb4c4e41|hsk_recv:594|close_recv:410881|close_send:410908|last_recv:410858|last_send:410908|mp_enable:0|create:1|validated:1|active:1|path_info:0/0/0/a/0,1,1,1,0,0,0,0,0,0,0,34,32,29,121,0,338,i0,4,24,33,4,26,310,0,4,35,44,40004,27,410,0,4,24,33,4,25,309,0,4,35,40000,37,410,4,20,80,35,309,4,18,4,36,309,0-2,0-2,0-0,0-0,0-0,0-0,0-3917,0-9353,0-25,0-29,0-0,0-0,0-0,0-0,0-0,0-0,0-0,0-0|alpn:h3|rebind_count:0|rebind_valid:0|rtx_pkt:0|tlp_pkt:0|snd_pkt:25|spurious_loss:0|detected_loss:0|max_pto:0|finished_streams:1|cli_bidi_s:2|svr_bidi_s:0|fec_exist:0|fec_ensch:NO_FEC|fec_desch:NO_FEC|fec_neg_fail:0|fec_mp_mode:NO_FEC|send_fec_pkts:0|recovered_fec_num:0|max_po_size:1200|max_probing_size:1420|ppo_size:1420|ext_conn_info:{"common": "0,0,0,0,0",}|max_acked_po_size:1200|enable_pmtud:0|avg_closed_time:0|passive_bidi_s_max:2|
+relay-1        | [2026/11/29 10:13:19 277915] [error] |scid:5803d6da4a5466c2|xqc_process_conn_close_frame|with err:0x52e4a40fa8db|
+relay-1        | [2026/11/29 10:13:19 277928] [error] |scid:5803d6da4a5466c2|xqc_process_conn_close_frame|conn:00005CA5F7294590|err:0x52e4a40fa8db|l-0.0.0.0-4443-5803d6da4a5466c2 p-172.18.0.3-57142-c1be055862d31a9d|
+test-client-1  | ok 6 - announce-subscribe
+test-client-1  |   ---
+test-client-1  |   duration_ms: 513
+test-client-1  |   ...
+test-client-1  | https://relay:4443/ connected via WebTransport
+test-client-1  | https://relay:4443/ negotiated ALPN: moqt-22
+test-client-1  | subscribe_namespace written: requestId=0
+relay-1        | [2026/11/29 10:13:19 357432] [report] |scid:5803d6da4a5466c2|xqc_conn_destroy|00005CA5F7294590|has_0rtt:0|0rtt_accept:0|token_ok:0|handshake_time:870|first_send_delay:1045|conn_persist:289162|keyupdate_cnt:0|err:0x52e4a40fa8db|close_msg:remote error|l-0.0.0.0-4443-5803d6da4a5466c2 p-172.18.0.3-57142-c1be055862d31a9d|hsk_recv:636|close_recv:209645|close_send:209682|last_recv:209623|last_send:209682|mp_enable:0|create:1|validated:1|active:1|path_info:0/0/0/a/0,1,1,1,0,0,0,0,0,0,0,37,35,32,130,0,354,i0,4,28,37,8,29,109,0,4,33,42,40004,30,209,0,4,24,33,4,28,108,0,4,35,40000,32,209,4,20,80,30,108,4,18,4,31,109,0-2,0-2,0-0,0-0,0-0,0-0,0-4027,0-9460,0-26,0-32,0-0,0-0,0-0,0-0,0-0,0-0,0-0,0-0|alpn:h3|rebind_count:0|rebind_valid:0|rtx_pkt:0|tlp_pkt:0|snd_pkt:26|spurious_loss:0|detected_loss:0|max_pto:0|finished_streams:1|cli_bidi_s:3|svr_bidi_s:0|fec_exist:0|fec_ensch:NO_FEC|fec_desch:NO_FEC|fec_neg_fail:0|fec_mp_mode:NO_FEC|send_fec_pkts:0|recovered_fec_num:0|max_po_size:1200|max_probing_size:1420|ppo_size:1420|ext_conn_info:{"common": "0,0,0,0,0",}|max_acked_po_size:1200|enable_pmtud:0|avg_closed_time:0|passive_bidi_s_max:3|
+test-client-1  | https://relay:4443/ connected via WebTransport
+test-client-1  | https://relay:4443/ negotiated ALPN: moqt-22
+test-client-1  | announced: broadcast=moq-test/interop active=true
+test-client-1  | subscribe start: id=2 broadcast=moq-test/interop track=test-track
+test-client-1  | subscribe written: id=2 broadcast=moq-test/interop track=test-track
+test-client-1  | publish ok: broadcast=moq-test/interop track=test-track
+test-client-1  | subscribe ok: id=2 broadcast=moq-test/interop track=test-track
+test-client-1  | subscribe error: id=2 broadcast=moq-test/interop track=test-track error=RESET_STREAM: 3
+test-client-1  | announced: broadcast=moq-test/interop active=false
+test-client-1  | publish done: broadcast=moq-test/interop track=test-track
+test-client-1  | publish error: broadcast=moq-test/interop track=test-track error=session error: connection error: closed
+relay-1        | [2026/11/29 10:13:19 869529] [report] |scid:d323e5fa987d8d45|xqc_h3_request_destroy|stream_id:0|close_msg:finished|err:0|rcvd_bdy_sz:7|snd_bdy_sz:0|rcvd_hdr_sz:249|snd_hdr_sz:30|create:1795947199783238|blkd:0|nblkd:0|hdr_b:2|hdr_e:8|bdy_b:5194|fin:5192|recv_end:5197|hrd_send:29|bdy_send:5241|fin_send:5768|fin_ack:6413|last_send:6441|last_recv:6424|mp_state:0|path_info:(1,0,0/0/0/a/0,26,233,0,0,0)#0-2-2-26-233-213-2|comp_hdr_s:22|comp_hdr_r:221|fst_fin_snd:5768|sched_blk:0|sched_blk_time:0|cwnd_blk:0|cwnd_blk_time:0|pacing_blk:0|pacing_blk_time:0|begin_state:(0,16,0,0,79298,158597,0)|end_state:(0,17,0,0,110168,220337,0)|is_fec_protected:0|fec_reco_pkt_cnt:0|fec_block_size_mode:0|fst_rpr_ts:0|last_rpr_ts:0|fec_fin_delay:0|external_stream_info:{}|fastpath:0|
+relay-1        | [2026/11/29 10:13:19 889827] [error] |scid:d323e5fa987d8d45|xqc_process_conn_close_frame|with err:0x52e4a40fa8db|
+relay-1        | [2026/11/29 10:13:19 889836] [error] |scid:d323e5fa987d8d45|xqc_process_conn_close_frame|conn:00005CA5F7294590|err:0x52e4a40fa8db|l-0.0.0.0-4443-d323e5fa987d8d45 p-172.18.0.3-59568-fd60c2105b67bccd|
+test-client-1  | subscribe_namespace error: session error: connection error: closed
+test-client-1  | broadcast discovery failed; broadcasts resolve on request only. 172 |         if (!this.#reader) {
+test-client-1  | 173 |             return false;
+test-client-1  | 174 |         }
+test-client-1  | 175 |         // Every read of this stream funnels through here, so decoding the peer's reset code
+test-client-1  | 176 |         // once is enough to keep the raw transport error out of every caller (and every app).
+test-client-1  | 177 |         const result = await this.#reader.read().catch((err) => {
+test-client-1  |                                                        ^
+test-client-1  | error: session error: connection error: closed
+test-client-1  |  code: "GenericFailure"
+test-client-1  | 
+test-client-1  |       at async #fill (/app/node_modules/@moq/net/stream.js:177:50)
+test-client-1  |       at async done (/app/node_modules/@moq/net/stream.js:343:29)
+test-client-1  |       at async <anonymous> (/app/node_modules/@moq/net/ietf/subscriber.js:278:58)
+test-client-1  | 
+relay-1        | [2026/11/29 10:13:19 969295] [report] |scid:d323e5fa987d8d45|xqc_conn_destroy|00005CA5F7294590|has_0rtt:0|0rtt_accept:0|token_ok:0|handshake_time:874|first_send_delay:1019|conn_persist:187053|keyupdate_cnt:1|err:0x52e4a40fa8db|close_msg:remote error|l-0.0.0.0-4443-d323e5fa987d8d45 p-172.18.0.3-59568-fd60c2105b67bccd|hsk_recv:634|close_recv:107585|close_send:107615|last_recv:107565|last_send:107615|mp_enable:0|create:1|validated:1|active:1|path_info:0/0/0/a/0,1,1,1,0,0,0,0,0,0,0,36,31,28,121,0,338,i0,4,33,42,40004,25,107,0,4,22,31,4,23,7,0,4,28,37,8,24,7,0,4,20,80,31,6,4,18,4,32,7,4,35,40000,33,107,0-2,0-2,0-0,0-0,0-0,0-0,0-3970,0-9309,0-25,0-28,0-0,0-0,0-0,0-0,0-0,0-0,0-0,0-0|alpn:h3|rebind_count:0|rebind_valid:0|rtx_pkt:0|tlp_pkt:0|snd_pkt:25|spurious_loss:0|detected_loss:0|max_pto:0|finished_streams:1|cli_bidi_s:2|svr_bidi_s:0|fec_exist:0|fec_ensch:NO_FEC|fec_desch:NO_FEC|fec_neg_fail:0|fec_mp_mode:NO_FEC|send_fec_pkts:0|recovered_fec_num:0|max_po_size:1200|max_probing_size:1420|ppo_size:1420|ext_conn_info:{"common": "0,0,0,0,0",}|max_acked_po_size:1200|enable_pmtud:0|avg_closed_time:0|passive_bidi_s_max:2|
+relay-1        | [2026/11/29 10:13:19 971441] [report] |scid:611aa2740462f35f|xqc_h3_request_destroy|stream_id:0|close_msg:finished|err:0|rcvd_bdy_sz:7|snd_bdy_sz:0|rcvd_hdr_sz:249|snd_hdr_sz:30|create:1795947199279737|blkd:0|nblkd:0|hdr_b:1|hdr_e:7|bdy_b:610262|fin:610247|recv_end:610266|hrd_send:28|bdy_send:610282|fin_send:610333|fin_ack:610379|last_send:610436|last_recv:610426|mp_state:0|path_info:(1,0,0/0/0/a/0,26,233,0,0,0)#0-2-2-26-233-253-2|comp_hdr_s:22|comp_hdr_r:221|fst_fin_snd:610333|sched_blk:0|sched_blk_time:0|cwnd_blk:0|cwnd_blk_time:0|pacing_blk:0|pacing_blk_time:0|begin_state:(0,16,0,0,107317,214635,0)|end_state:(0,17,0,0,59785,119570,0)|is_fec_protected:0|fec_reco_pkt_cnt:0|fec_block_size_mode:0|fst_rpr_ts:0|last_rpr_ts:0|fec_fin_delay:0|external_stream_info:{}|fastpath:0|
+relay-1        | [2026/11/29 10:13:19 990681] [error] |scid:611aa2740462f35f|xqc_process_conn_close_frame|with err:0x52e4a40fa8db|
+test-client-1  | ok 7 - subscribe-before-announce
+relay-1        | [2026/11/29 10:13:19 990691] [error] |scid:611aa2740462f35f|xqc_process_conn_close_frame|conn:00005CA5F72E4690|err:0x52e4a40fa8db|l-0.0.0.0-4443-611aa2740462f35f p-172.18.0.3-46223-3ef11d07b0591910|
+test-client-1  |   ---
+test-client-1  |   duration_ms: 713
+test-client-1  |   ...
+test-client-1  | https://relay:4443/ connected via WebTransport
+test-client-1  | https://relay:4443/ negotiated ALPN: moqt-22
+test-client-1  | https://relay:4443/ connected via WebTransport
+test-client-1  | https://relay:4443/ negotiated ALPN: moqt-22
+test-client-1  | subscribe_namespace written: requestId=0
+test-client-1  | announced: broadcast=moq-test/data-subgroup-basic/19dab1b338b21731ac21749cde2ca9d4 active=true
+test-client-1  | subscribe start: id=2 broadcast=moq-test/data-subgroup-basic/19dab1b338b21731ac21749cde2ca9d4/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0 track=track
+test-client-1  | subscribe written: id=2 broadcast=moq-test/data-subgroup-basic/19dab1b338b21731ac21749cde2ca9d4/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0 track=track
+test-client-1  | publish ok: broadcast=moq-test/data-subgroup-basic/19dab1b338b21731ac21749cde2ca9d4/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0 track=track
+test-client-1  | subscribe ok: id=2 broadcast=moq-test/data-subgroup-basic/19dab1b338b21731ac21749cde2ca9d4/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0 track=track
+test-client-1  | publish done: broadcast=moq-test/data-subgroup-basic/19dab1b338b21731ac21749cde2ca9d4/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0 track=track
+test-client-1  | subscribe close: id=2 broadcast=moq-test/data-subgroup-basic/19dab1b338b21731ac21749cde2ca9d4/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0 track=track
+test-client-1  | announced: broadcast=moq-test/data-subgroup-basic/19dab1b338b21731ac21749cde2ca9d4 active=false
+relay-1        | [2026/11/29 10:13:20 071450] [report] |scid:611aa2740462f35f|xqc_conn_destroy|00005CA5F72E4690|has_0rtt:0|0rtt_accept:0|token_ok:0|handshake_time:782|first_send_delay:951|conn_persist:792643|keyupdate_cnt:0|err:0x52e4a40fa8db|close_msg:remote error|l-0.0.0.0-4443-611aa2740462f35f p-172.18.0.3-46223-3ef11d07b0591910|hsk_recv:584|close_recv:711874|close_send:711906|last_recv:711852|last_send:711906|mp_enable:0|create:1|validated:1|active:1|path_info:0/0/0/a/0,1,1,1,0,0,0,0,0,0,0,41,35,32,130,0,354,i0,4,28,37,8,28,611,0,4,33,42,40004,29,711,0,4,22,31,4,27,611,0,4,18,4,33,611,4,35,40000,34,711,4,20,80,32,611,0-2,0-2,0-0,0-0,0-0,0-0,0-4159,0-9469,0-27,0-32,0-0,0-0,0-0,0-0,0-0,0-0,0-0,0-0|alpn:h3|rebind_count:0|rebind_valid:0|rtx_pkt:0|tlp_pkt:0|snd_pkt:27|spurious_loss:0|detected_loss:0|max_pto:0|finished_streams:1|cli_bidi_s:3|svr_bidi_s:0|fec_exist:0|fec_ensch:NO_FEC|fec_desch:NO_FEC|fec_neg_fail:0|fec_mp_mode:NO_FEC|send_fec_pkts:0|recovered_fec_num:0|max_po_size:1200|max_probing_size:1420|ppo_size:1420|ext_conn_info:{"common": "0,0,0,0,0",}|max_acked_po_size:1200|enable_pmtud:0|avg_closed_time:0|passive_bidi_s_max:3|
+relay-1        | [2026/11/29 10:13:20 139549] [error] |scid:428a348af8b26d6e|xqc_process_conn_close_frame|with err:0x52e4a40fa8db|
+relay-1        | [2026/11/29 10:13:20 139556] [error] |scid:428a348af8b26d6e|xqc_process_conn_close_frame|conn:00005CA5F73089D0|err:0x52e4a40fa8db|l-0.0.0.0-4443-428a348af8b26d6e p-172.18.0.3-50214-b6064ba665fd7043|
+test-client-1  | subscribe_namespace error: session error: connection error: closed
+test-client-1  | broadcast discovery failed; broadcasts resolve on request only. 172 |         if (!this.#reader) {
+test-client-1  | 173 |             return false;
+test-client-1  | 174 |         }
+test-client-1  | 175 |         // Every read of this stream funnels through here, so decoding the peer's reset code
+test-client-1  | 176 |         // once is enough to keep the raw transport error out of every caller (and every app).
+test-client-1  | 177 |         const result = await this.#reader.read().catch((err) => {
+test-client-1  |                                                        ^
+test-client-1  | error: session error: connection error: closed
+test-client-1  |  code: "GenericFailure"
+test-client-1  | 
+test-client-1  |       at async #fill (/app/node_modules/@moq/net/stream.js:177:50)
+test-client-1  |       at async done (/app/node_modules/@moq/net/stream.js:343:29)
+test-client-1  |       at async <anonymous> (/app/node_modules/@moq/net/ietf/subscriber.js:278:58)
+test-client-1  | 
+relay-1        | [2026/11/29 10:13:20 144301] [report] |scid:428a348af8b26d6e|xqc_h3_request_destroy|stream_id:0|close_msg:finished|err:-1542477605|rcvd_bdy_sz:7|snd_bdy_sz:0|rcvd_hdr_sz:249|snd_hdr_sz:30|create:1795947199993497|blkd:0|nblkd:0|hdr_b:2|hdr_e:8|bdy_b:45427|fin:45425|recv_end:45430|hrd_send:29|bdy_send:45462|fin_send:71675|fin_ack:71696|last_send:146077|last_recv:146030|mp_state:0|path_info:(1,0,0/0/0/a/0,26,233,0,1,0)#0-4-2-30-233-244-2|comp_hdr_s:22|comp_hdr_r:221|fst_fin_snd:45513|sched_blk:0|sched_blk_time:0|cwnd_blk:0|cwnd_blk_time:0|pacing_blk:0|pacing_blk_time:0|begin_state:(0,16,0,0,93050,186100,0)|end_state:(0,17,0,0,155912,311825,0)|is_fec_protected:0|fec_reco_pkt_cnt:0|fec_block_size_mode:0|fst_rpr_ts:0|last_rpr_ts:0|fec_fin_delay:0|external_stream_info:{}|fastpath:0|
+relay-1        | [2026/11/29 10:13:20 219427] [report] |scid:428a348af8b26d6e|xqc_conn_destroy|00005CA5F73089D0|has_0rtt:0|0rtt_accept:0|token_ok:0|handshake_time:827|first_send_delay:998|conn_persist:226906|keyupdate_cnt:0|err:0x52e4a40fa8db|close_msg:remote error|l-0.0.0.0-4443-428a348af8b26d6e p-172.18.0.3-50214-b6064ba665fd7043|hsk_recv:608|close_recv:147027|close_send:147053|last_recv:147006|last_send:147053|mp_enable:0|create:1|validated:1|active:1|path_info:0/0/0/a/0,1,1,1,0,0,0,0,0,0,0,80,129,126,211,0,1097,i0,4,29,38,8,123,72,0,4,23,32,4,124,72,0,4,34,43,40004,125,147,0,4,19,4,72,72,4,35,40000,77,147,4,20,4,71,72,0-2,0-2,0-0,0-0,0-0,0-0,0-5702,0-13132,0-26,0-126,0-0,0-1,0-0,0-0,0-0,0-0,0-0,0-0|alpn:h3|rebind_count:0|rebind_valid:0|rtx_pkt:0|tlp_pkt:1|snd_pkt:26|spurious_loss:1|detected_loss:1|max_pto:1|finished_streams:6|cli_bidi_s:2|svr_bidi_s:0|fec_exist:0|fec_ensch:NO_FEC|fec_desch:NO_FEC|fec_neg_fail:0|fec_mp_mode:NO_FEC|send_fec_pkts:0|recovered_fec_num:0|max_po_size:1200|max_probing_size:1420|ppo_size:1420|ext_conn_info:{"common": "0,0,0,0,1",}|max_acked_po_size:1200|enable_pmtud:0|avg_closed_time:0|passive_bidi_s_max:2|
+relay-1        | [2026/11/29 10:13:20 240589] [error] |scid:ff50325ce30d541f|xqc_process_conn_close_frame|with err:0x52e4a40fa8db|
+relay-1        | [2026/11/29 10:13:20 240597] [error] |scid:ff50325ce30d541f|xqc_process_conn_close_frame|conn:00005CA5F730B430|err:0x52e4a40fa8db|l-0.0.0.0-4443-ff50325ce30d541f p-172.18.0.3-54652-9e84848ddf8f10c2|
+test-client-1  | ok 8 - data-subgroup-basic
+test-client-1  |   ---
+test-client-1  |   duration_ms: 250
+test-client-1  |   test_spec_revision: 2
+test-client-1  |   ...
+relay-1        | [2026/11/29 10:13:20 290592] [report] |scid:ff50325ce30d541f|xqc_h3_request_destroy|stream_id:0|close_msg:finished|err:-1542477605|rcvd_bdy_sz:7|snd_bdy_sz:0|rcvd_hdr_sz:249|snd_hdr_sz:30|create:1795947199996953|blkd:0|nblkd:0|hdr_b:1|hdr_e:7|bdy_b:142946|fin:142944|recv_end:142949|hrd_send:28|bdy_send:142968|fin_send:143034|fin_ack:143063|last_send:243680|last_recv:243619|mp_state:0|path_info:(1,0,0/0/0/a/0,26,233,0,0,0)#0-2-2-26-233-2449-2|comp_hdr_s:22|comp_hdr_r:221|fst_fin_snd:143034|sched_blk:0|sched_blk_time:0|cwnd_blk:0|cwnd_blk_time:0|pacing_blk:0|pacing_blk_time:0|begin_state:(0,16,0,0,101883,203767,0)|end_state:(0,18,0,0,6477,12954,2)|is_fec_protected:0|fec_reco_pkt_cnt:0|fec_block_size_mode:0|fst_rpr_ts:0|last_rpr_ts:0|fec_fin_delay:0|external_stream_info:{}|fastpath:0|
+[Ktest-client-1 exited with code 0
+ Compose Stopping Aborting on container exit...
+ Container runner-upstream-test-client-1 Stopping 
+ Container runner-upstream-test-client-1 Stopped 
+ Container runner-upstream-relay-1 Stopping 
+relay-1        | [2026/11/29 10:13:20 366362] [report] |scid:ff50325ce30d541f|xqc_conn_destroy|00005CA5F730B430|has_0rtt:0|0rtt_accept:0|token_ok:0|handshake_time:898|first_send_delay:1071|conn_persist:370458|keyupdate_cnt:0|err:0x52e4a40fa8db|close_msg:remote error|l-0.0.0.0-4443-ff50325ce30d541f p-172.18.0.3-54652-9e84848ddf8f10c2|hsk_recv:615|close_recv:244686|close_send:244730|last_recv:244669|last_send:244730|mp_enable:0|create:1|validated:1|active:1|path_info:0/0/0/a/0,1,1,1,0,0,0,0,0,0,0,56,46,43,804,0,502,i0,4,33,42,40004,41,244,0,4,22,31,4,39,144,0,4,29,38,8,40,144,0,4,18,4,50,144,4,35,40000,51,244,4,20,80,49,144,0-2,0-2,0-0,0-0,0-0,0-2,0-5343,0-9957,0-45,0-43,0-0,0-0,0-0,0-0,0-0,0-0,0-0,0-0|alpn:h3|rebind_count:0|rebind_valid:0|rtx_pkt:0|tlp_pkt:0|snd_pkt:45|spurious_loss:0|detected_loss:0|max_pto:0|finished_streams:6|cli_bidi_s:3|svr_bidi_s:0|fec_exist:0|fec_ensch:NO_FEC|fec_desch:NO_FEC|fec_neg_fail:0|fec_mp_mode:NO_FEC|send_fec_pkts:0|recovered_fec_num:0|max_po_size:1200|max_probing_size:1420|ppo_size:1420|ext_conn_info:{"common": "0,0,0,0,0",}|max_acked_po_size:1200|enable_pmtud:0|avg_closed_time:0|passive_bidi_s_max:3|
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/common/utils/huffman/xqc_huffman.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/tls/xqc_null_crypto.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/tls/xqc_hkdf.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/webtransport/xqc_webtransport_conn.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/http3/qpack/xqc_prefixed_str.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/http3/qpack/xqc_prefixed_int.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/moq/moqt/xqc_moqt_filter.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/congestion_control/xqc_sample.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/congestion_control/xqc_cubic.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/common/utils/var_buf/xqc_var_buf.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/common/utils/2d_hash/xqc_2d_hash_table.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/common/utils/ringmem/xqc_ring_mem.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/common/utils/ringarray/xqc_ring_array.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/common/utils/vint/xqc_variable_len_int.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/common/utils/vint/xqc_discrete_int_parser.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/common/xqc_time.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/common/xqc_log_event_callback.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/common/xqc_log.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/common/xqc_str.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/common/xqc_random.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/tls/babassl/xqc_ssl_if_impl.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/tls/babassl/xqc_crypto_impl.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/tls/babassl/xqc_hkdf_impl.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/tls/xqc_tls.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/tls/xqc_tls_ctx.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/tls/xqc_crypto.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/transport/scheduler/xqc_scheduler_rap.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/transport/scheduler/xqc_scheduler_common.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/transport/scheduler/xqc_scheduler_minrtt.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/transport/reinjection_control/xqc_reinj_dgram.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/transport/xqc_recv_timestamps_info.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/transport/xqc_reinjection.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/transport/xqc_timer.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/transport/xqc_transport_params.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/transport/xqc_multipath.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/transport/xqc_utils.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/transport/xqc_pacing.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/transport/xqc_recv_record.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/transport/xqc_frame.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/transport/xqc_packet.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/transport/xqc_send_queue.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/transport/xqc_send_ctl.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/transport/xqc_packet_in.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/transport/xqc_packet_out.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/transport/xqc_datagram.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/transport/xqc_stream.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/transport/xqc_frame_parser.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/transport/xqc_packet_parser.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/transport/xqc_cid.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/transport/xqc_client.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/transport/xqc_conn.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/transport/xqc_engine.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/webtransport/xqc_webtransport_stream.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/webtransport/xqc_webtransport_session.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/webtransport/xqc_webtransport_request_adapter.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/webtransport/xqc_webtransport_h3_stream.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/webtransport/xqc_webtransport_dgram.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/webtransport/xqc_webtransport_ctx.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/http3/xqc_h3_ext_bytestream.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/http3/xqc_h3_ext_dgram.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/http3/qpack/dtable/xqc_dtable.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/http3/qpack/stable/xqc_stable.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/http3/qpack/xqc_ins.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/http3/qpack/xqc_rep.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/http3/qpack/xqc_encoder.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/http3/qpack/xqc_decoder.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/http3/qpack/xqc_qpack.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/http3/xqc_h3_ctx.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/http3/xqc_h3_header.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/http3/frame/xqc_h3_frame.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/http3/xqc_h3_request.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/http3/xqc_h3_stream.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/http3/xqc_h3_conn.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/moq/moqt/xqc_moqt_webtransport.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/moq/cjson/cJSON.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/moq/moqt/xqc_moqt_session.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/moq/moqt/xqc_moqt_transport.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/moq/moqt/xqc_moqt_quic.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/moq/moqt/xqc_moqt_fetch.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/moq/moqt/xqc_moqt_object.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/moq/moqt/xqc_moqt_track.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/moq/moqt/xqc_moqt_request.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/moq/moqt/xqc_moqt_message.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/moq/moqt/xqc_moqt_codec.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/moq/moqt_relay/xqc_moqt_relay_data.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/moq/moqt_relay/xqc_moqt_relay.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/moq/msf/xqc_msf.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/moq/loc/xqc_loc.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/tests/CMakeFiles/moqt_interop.dir/complex_case/complex_case_common.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/tests/CMakeFiles/moqt_interop.dir/__/interop/moqt/media.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/tests/CMakeFiles/moqt_interop.dir/__/interop/moqt/fixture.c.gcda:Skip
+relay-1        | profiling:/src:Cannot create directory
+relay-1        | profiling:/src/build/validation/tests/CMakeFiles/moqt_interop.dir/__/interop/moqt/endpoint.c.gcda:Skip
+ Container runner-upstream-relay-1 Stopped 
+[Krelay-1 exited with code 0
+
+Test results in mlog/
