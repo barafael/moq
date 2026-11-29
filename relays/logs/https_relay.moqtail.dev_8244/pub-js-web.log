@@ -1,4 +1,0 @@
-publishing smoke-js-web-4908-18185.hang (fake camera, vite) to https://relay.moqtail.dev:8244
-[page] negotiated protocol: moqt-22
-[page] subscribe_namespace written: requestId=0
-[page] publish ok: broadcast=smoke-js-web-4908-18185.hang track=catalog.json

@@ -1,16 +1,19 @@
-[page] negotiated protocol: moqt-19
-[page] subscribe_namespace written: requestId=0
-[page] announced: broadcast=moq-test/3033/interop/namespace-discovery active=true
-[page] announced: broadcast=demo active=true
-[page] announced: broadcast=simulcast active=true
-[page] announced: broadcast=video active=true
-[page] announced: broadcast=smoke-js-web-4908-7464.hang active=true
-[page] subscribe start: id=2 broadcast=smoke-js-web-4908-7464.hang track=catalog.json
-[page] subscribe written: id=2 broadcast=smoke-js-web-4908-7464.hang track=catalog.json
-[page] subscribe ok: id=2 broadcast=smoke-js-web-4908-7464.hang track=catalog.json
-[page] received catalog hang smoke-js-web-4908-7464.hang {video: Object, clock: Object}
-[page] subscribe start: id=4 broadcast=smoke-js-web-4908-7464.hang track=video
-[page] subscribe written: id=4 broadcast=smoke-js-web-4908-7464.hang track=video
-[page] subscribe ok: id=4 broadcast=smoke-js-web-4908-7464.hang track=video
-[page] received catalog hang smoke-js-web-4908-7464.hang {video: Object, clock: Object}
-decoded 4 frames from smoke-js-web-4908-7464.hang (vite)
+[page] Failed to establish a connection to https://moqt.nokiaresearch.com:8443/moq: net::ERR_QUIC_PROTOCOL_ERROR.
+[page] connection error: AggregateError: All promises were rejected
+[page] Failed to establish a connection to https://moqt.nokiaresearch.com:8443/moq: net::ERR_QUIC_PROTOCOL_ERROR.
+[page] connection error: AggregateError: All promises were rejected
+[page] Failed to establish a connection to https://moqt.nokiaresearch.com:8443/moq: net::ERR_QUIC_PROTOCOL_ERROR.
+[page] connection error: AggregateError: All promises were rejected
+[page] Failed to establish a connection to https://moqt.nokiaresearch.com:8443/moq: net::ERR_QUIC_PROTOCOL_ERROR.
+[page] connection error: AggregateError: All promises were rejected
+[page] Failed to establish a connection to https://moqt.nokiaresearch.com:8443/moq: net::ERR_QUIC_PROTOCOL_ERROR.
+[page] connection error: AggregateError: All promises were rejected
+[page] Failed to establish a connection to https://moqt.nokiaresearch.com:8443/moq: net::ERR_QUIC_PROTOCOL_ERROR.
+[page] connection error: AggregateError: All promises were rejected
+[page] Failed to establish a connection to https://moqt.nokiaresearch.com:8443/moq: net::ERR_QUIC_PROTOCOL_ERROR.
+[page] connection error: AggregateError: All promises were rejected
+[page] Failed to establish a connection to https://moqt.nokiaresearch.com:8443/moq: net::ERR_QUIC_PROTOCOL_ERROR.
+[page] connection error: AggregateError: All promises were rejected
+[page] Failed to establish a connection to https://moqt.nokiaresearch.com:8443/moq: net::ERR_QUIC_PROTOCOL_ERROR.
+[page] connection error: AggregateError: All promises were rejected
+decoded 0 frames from smoke-js-web-4069-26993.hang (vite)
