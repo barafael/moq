@@ -1,7 +1,7 @@
 [
   {
-    "generated": "2026-11-30T21:12:35Z",
-    "run_url": "https://github.com/barafael/moq/actions/runs/46512703418",
+    "generated": "2026-12-02T05:45:59Z",
+    "run_url": "https://github.com/barafael/moq/actions/runs/46818377881",
     "endpoints": {
       "moqt://aiomoqt-relay.marzresearch.net:4443": {
         "ok": true,
@@ -28,11 +28,11 @@
         "total": 6
       },
       "moqt://lminiero.it:9000": {
-        "ok": true,
+        "ok": false,
         "versions": [
           "moq-transport-22"
         ],
-        "passed": 1,
+        "passed": 0,
         "total": 1
       },
       "https://us-west-2.relay.quicr.org:33437/relay": {
@@ -238,19 +238,19 @@
         "total": 1
       },
       "moqt://interop-k7m2-prestage.ove.us-phoenix-1.oci.oraclecloud.com:4443/interop": {
-        "ok": true,
+        "ok": false,
         "versions": [
-          "moq-transport-16"
+          "moq-transport-22"
         ],
-        "passed": 1,
+        "passed": 0,
         "total": 1
       },
       "https://interop-k7m2-prestage.ove.us-phoenix-1.oci.oraclecloud.com:4443/interop": {
         "ok": false,
         "versions": [
-          "moq-transport-16"
+          "moq-transport-22"
         ],
-        "passed": 1,
+        "passed": 0,
         "total": 6
       }
     }
