@@ -2,6 +2,28 @@ https://cdn.moq.dev/anon connected via WebTransport
 https://cdn.moq.dev/anon negotiated ALPN: moq-lite-06
 announced: prefix=
 connected version=moq-lite-06
+announced: broadcast=moq-radio/my-music active=true
+announced: broadcast=moq-radio/my-music/tags/block-tales active=true
+announced: broadcast=moq-radio/my-music/tags/celeste active=true
+announced: broadcast=moq-radio/my-music/tags/cover active=true
+announced: broadcast=moq-radio/my-music/tags/deltarune active=true
+announced: broadcast=moq-radio/my-music/tags/hollow-knight active=true
+announced: broadcast=moq-radio/my-music/tags/mario active=true
+announced: broadcast=moq-radio/my-music/tags/mario-kart active=true
+announced: broadcast=moq-radio/my-music/tags/mario-luigi active=true
+announced: broadcast=moq-radio/my-music/tags/metal active=true
+announced: broadcast=moq-radio/my-music/tags/mother active=true
+announced: broadcast=moq-radio/my-music/tags/nerd active=true
+announced: broadcast=moq-radio/my-music/tags/nintendo active=true
+announced: broadcast=moq-radio/my-music/tags/normal active=true
+announced: broadcast=moq-radio/my-music/tags/paper-mario active=true
+announced: broadcast=moq-radio/my-music/tags/rock active=true
+announced: broadcast=moq-radio/my-music/tags/smash-bros active=true
+announced: broadcast=moq-radio/my-music/tags/undertale active=true
+announced: broadcast=moq-radio/my-music/tags/ut-dr active=true
+announced: broadcast=moq-radio/my-music/tags/video-game active=true
+announced: broadcast=moq-radio/my-music/tags/vocaloid active=true
+announced: broadcast=moq-radio/my-music/tags/xenoblade active=true
 announced: broadcast=moq-radio/test/ibomb active=true
 announced: broadcast=moq-radio/test/ibomb/rock active=true
 announced: broadcast=moq-radio/test/ibomb/rock/dawnfall active=true
@@ -18,17 +40,24 @@ announced: broadcast=moq-radio/test/ibomb/video-game/ut-and-dr/toby-fox-trevor-a
 announced: broadcast=moq-radio/test/ibomb/video-game/ut-and-dr/undertale active=true
 announced: broadcast=moq-radio/test/ibomb/vocaloid active=true
 announced: broadcast=moq-radio/test/ibomb/vocaloid/mirror-modulation active=true
-announced: broadcast=smoke-rust-4084-11553.hang active=true
-announced: broadcast=smoke-rust-4084-23221.hang active=true
-subscribe start: id=0 broadcast=smoke-rust-4084-23221.hang track=catalog.json
-announced: broadcast=sp-blume-town-test active=true
 announce: prefix=
-subscribe ok: id=0 broadcast=smoke-rust-4084-23221.hang track=catalog.json
-subscribe start: id=1 broadcast=smoke-rust-4084-23221.hang track=0.avc3
-subscribe ok: id=1 broadcast=smoke-rust-4084-23221.hang track=0.avc3
-received 6709 bytes from smoke-rust-4084-23221.hang
-subscribe close: id=0 broadcast=smoke-rust-4084-23221.hang track=catalog.json
-subscribe close: id=1 broadcast=smoke-rust-4084-23221.hang track=0.avc3
+announced: broadcast=moq-radio/test/my-music-dev active=true
+announced: broadcast=moq-radio/test/my-music-dev/tags/block-tales active=true
+announced: broadcast=moq-radio/test/my-music-dev/tags/deltarune active=true
+announced: broadcast=moq-radio/test/my-music-dev/tags/undertale active=true
+announced: broadcast=moq-radio/test/my-music-dev/tags/ut-dr active=true
+announced: broadcast=moq-radio/test/my-music-dev/tags/vg active=true
+announced: broadcast=moq-radio/test/my-music-dev/tags/vocaloid active=true
+announced: broadcast=moq-radio/test/my-music-dev/tags/xenoblade active=true
+announced: broadcast=smoke-rust-4177-11359.hang active=true
+subscribe start: id=0 broadcast=smoke-rust-4177-11359.hang track=catalog.json
+announced: broadcast=sp-blume-town-test active=true
+subscribe ok: id=0 broadcast=smoke-rust-4177-11359.hang track=catalog.json
+subscribe start: id=1 broadcast=smoke-rust-4177-11359.hang track=0.avc3
+subscribe ok: id=1 broadcast=smoke-rust-4177-11359.hang track=0.avc3
+received 6709 bytes from smoke-rust-4177-11359.hang
+subscribe close: id=0 broadcast=smoke-rust-4177-11359.hang track=catalog.json
+subscribe close: id=1 broadcast=smoke-rust-4177-11359.hang track=0.avc3
 broadcast discovery failed; broadcasts resolve on request only. WebTransportError {
   source: "session",
   streamErrorCode: null,

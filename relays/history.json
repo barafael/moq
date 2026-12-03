@@ -1,7 +1,7 @@
 [
   {
-    "generated": "2026-12-02T05:45:59Z",
-    "run_url": "https://github.com/barafael/moq/actions/runs/46818377881",
+    "generated": "2026-12-03T10:11:43Z",
+    "run_url": "https://github.com/barafael/moq/actions/runs/47082142154",
     "endpoints": {
       "moqt://aiomoqt-relay.marzresearch.net:4443": {
         "ok": true,
@@ -28,11 +28,11 @@
         "total": 6
       },
       "moqt://lminiero.it:9000": {
-        "ok": false,
+        "ok": true,
         "versions": [
           "moq-transport-22"
         ],
-        "passed": 0,
+        "passed": 1,
         "total": 1
       },
       "https://us-west-2.relay.quicr.org:33437/relay": {
