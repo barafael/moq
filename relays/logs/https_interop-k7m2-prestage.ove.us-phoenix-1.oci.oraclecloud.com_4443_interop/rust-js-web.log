@@ -1,9 +1,9 @@
 [page] negotiated protocol: moqt-22
 [page] subscribe_namespace written: requestId=0
-[page] announced: broadcast=smoke-rust-4177-20236.hang active=true
-[page] subscribe start: id=2 broadcast=smoke-rust-4177-20236.hang track=catalog.json
-[page] subscribe written: id=2 broadcast=smoke-rust-4177-20236.hang track=catalog.json
-[page] subscribe error: id=2 broadcast=smoke-rust-4177-20236.hang track=catalog.json error=SUBSCRIBE error: not_supported (code=3) 
-[page] error fetching catalog smoke-rust-4177-20236.hang Error: SUBSCRIBE error: not_supported (code=3) 
-    at #C (http://localhost:43937/assets/index-DYbY3AOv.js:1:221762)
-decoded 0 frames from smoke-rust-4177-20236.hang (vite)
+[page] announced: broadcast=smoke-rust-4167-4135.hang active=true
+[page] subscribe start: id=2 broadcast=smoke-rust-4167-4135.hang track=catalog.json
+[page] subscribe written: id=2 broadcast=smoke-rust-4167-4135.hang track=catalog.json
+[page] subscribe error: id=2 broadcast=smoke-rust-4167-4135.hang track=catalog.json error=SUBSCRIBE error: not_supported (code=3) 
+[page] error fetching catalog smoke-rust-4167-4135.hang Error: SUBSCRIBE error: not_supported (code=3) 
+    at #C (http://localhost:33337/assets/index-DYbY3AOv.js:1:221762)
+decoded 0 frames from smoke-rust-4167-4135.hang (vite)
