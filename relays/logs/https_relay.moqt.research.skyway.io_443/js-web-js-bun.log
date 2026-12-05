@@ -1,0 +1,5 @@
+https://relay.moqt.research.skyway.io/ connected via WebTransport
+https://relay.moqt.research.skyway.io/ negotiated ALPN: moqt-18
+connected version=moq-transport-18
+subscribe_namespace written: requestId=0
+error: timed out waiting for data

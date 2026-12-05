@@ -1,7 +1,7 @@
 [
   {
-    "generated": "2026-12-04T16:57:31Z",
-    "run_url": "https://github.com/barafael/moq/actions/runs/47379712623",
+    "generated": "2026-12-05T17:12:44Z",
+    "run_url": "https://github.com/barafael/moq/actions/runs/47544929037",
     "endpoints": {
       "moqt://aiomoqt-relay.marzresearch.net:4443": {
         "ok": true,
@@ -120,7 +120,7 @@
         "versions": [
           "moq-transport-22"
         ],
-        "passed": 3,
+        "passed": 5,
         "total": 6
       },
       "https://relay.moqtail.dev": {
@@ -247,6 +247,14 @@
         "ok": false,
         "versions": [
           "moq-transport-22"
+        ],
+        "passed": 0,
+        "total": 6
+      },
+      "https://relay.moqt.research.skyway.io:443": {
+        "ok": false,
+        "versions": [
+          "moq-transport-18"
         ],
         "passed": 0,
         "total": 6
