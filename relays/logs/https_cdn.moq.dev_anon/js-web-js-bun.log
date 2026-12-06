@@ -12,14 +12,14 @@ announced: broadcast=moq-radio/test/my-music-dev/tags/vocaloid active=true
 announced: broadcast=moq-radio/test/my-music-dev/tags/xenoblade active=true
 announced: broadcast=sp-blume-town-test active=true
 announce: prefix=
-announced: broadcast=smoke-js-web-4317-1745.hang active=true
-subscribe start: id=0 broadcast=smoke-js-web-4317-1745.hang track=catalog.json
-subscribe ok: id=0 broadcast=smoke-js-web-4317-1745.hang track=catalog.json
-subscribe start: id=1 broadcast=smoke-js-web-4317-1745.hang track=video
-subscribe ok: id=1 broadcast=smoke-js-web-4317-1745.hang track=video
-received 6755 bytes from smoke-js-web-4317-1745.hang
-subscribe close: id=0 broadcast=smoke-js-web-4317-1745.hang track=catalog.json
-subscribe close: id=1 broadcast=smoke-js-web-4317-1745.hang track=video
+announced: broadcast=smoke-js-web-4172-17219.hang active=true
+subscribe start: id=0 broadcast=smoke-js-web-4172-17219.hang track=catalog.json
+subscribe ok: id=0 broadcast=smoke-js-web-4172-17219.hang track=catalog.json
+subscribe start: id=1 broadcast=smoke-js-web-4172-17219.hang track=video
+subscribe ok: id=1 broadcast=smoke-js-web-4172-17219.hang track=video
+received 6916 bytes from smoke-js-web-4172-17219.hang
+subscribe close: id=0 broadcast=smoke-js-web-4172-17219.hang track=catalog.json
+subscribe close: id=1 broadcast=smoke-js-web-4172-17219.hang track=video
 broadcast discovery failed; broadcasts resolve on request only. WebTransportError {
   source: "session",
   streamErrorCode: null,

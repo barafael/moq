@@ -1,17 +1,11 @@
-[page] Failed to establish a connection to https://moqt.nokiaresearch.com:4443/moq: net::ERR_CONNECTION_REFUSED.
+[page] Failed to establish a connection to https://moqt.nokiaresearch.com:4443/moq: net::ERR_QUIC_PROTOCOL_ERROR.QUIC_NETWORK_IDLE_TIMEOUT (No recent network activity after 4002617us. Timeout:4s num_undecryptable_packets: 0 {}).
 [page] connection error: AggregateError: All promises were rejected
-[page] Failed to establish a connection to https://moqt.nokiaresearch.com:4443/moq: net::ERR_CONNECTION_REFUSED.
+[page] Failed to establish a connection to https://moqt.nokiaresearch.com:4443/moq: net::ERR_QUIC_PROTOCOL_ERROR.QUIC_NETWORK_IDLE_TIMEOUT (No recent network activity after 4002569us. Timeout:4s num_undecryptable_packets: 0 {}).
 [page] connection error: AggregateError: All promises were rejected
-[page] Failed to establish a connection to https://moqt.nokiaresearch.com:4443/moq: net::ERR_CONNECTION_REFUSED.
+[page] Failed to establish a connection to https://moqt.nokiaresearch.com:4443/moq: net::ERR_QUIC_PROTOCOL_ERROR.QUIC_NETWORK_IDLE_TIMEOUT (No recent network activity after 4002002us. Timeout:4s num_undecryptable_packets: 0 {}).
 [page] connection error: AggregateError: All promises were rejected
-[page] Failed to establish a connection to https://moqt.nokiaresearch.com:4443/moq: net::ERR_CONNECTION_REFUSED.
+[page] Failed to establish a connection to https://moqt.nokiaresearch.com:4443/moq: net::ERR_QUIC_PROTOCOL_ERROR.QUIC_NETWORK_IDLE_TIMEOUT (No recent network activity after 4002693us. Timeout:4s num_undecryptable_packets: 0 {}).
 [page] connection error: AggregateError: All promises were rejected
-[page] Failed to establish a connection to https://moqt.nokiaresearch.com:4443/moq: net::ERR_CONNECTION_REFUSED.
+[page] Failed to establish a connection to https://moqt.nokiaresearch.com:4443/moq: net::ERR_QUIC_PROTOCOL_ERROR.QUIC_NETWORK_IDLE_TIMEOUT (No recent network activity after 4002376us. Timeout:4s num_undecryptable_packets: 0 {}).
 [page] connection error: AggregateError: All promises were rejected
-[page] Failed to establish a connection to https://moqt.nokiaresearch.com:4443/moq: net::ERR_CONNECTION_REFUSED.
-[page] connection error: AggregateError: All promises were rejected
-[page] Failed to establish a connection to https://moqt.nokiaresearch.com:4443/moq: net::ERR_CONNECTION_REFUSED.
-[page] connection error: AggregateError: All promises were rejected
-[page] Failed to establish a connection to https://moqt.nokiaresearch.com:4443/moq: net::ERR_CONNECTION_REFUSED.
-[page] connection error: AggregateError: All promises were rejected
-decoded 0 frames from smoke-rust-4317-31335.hang (vite)
+decoded 0 frames from smoke-rust-4172-24514.hang (vite)

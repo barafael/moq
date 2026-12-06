@@ -2,6 +2,8 @@ https://lminiero.it:9000/ connected via WebTransport
 https://lminiero.it:9000/ negotiated ALPN: moqt-22
 connected version=moq-transport-22
 subscribe_namespace written: requestId=0
+announced: broadcast=smoke-rust-4211-31810.hang active=true
+announced: broadcast=smoke-rust-4211-31810.hang active=false
 error: timed out waiting for data
 subscribe_namespace error: connection error: closed (source=session)
 broadcast discovery failed; broadcasts resolve on request only. WebTransportError {
@@ -37,5 +39,5 @@ broadcast discovery failed; broadcasts resolve on request only. WebTransportErro
   DATA_CLONE_ERR: 25,
   toString: [Function: toString],
 }
-subscribe start: id=2 broadcast=smoke-rust-4317-30010.hang track=catalog.json
-subscribe error: id=2 broadcast=smoke-rust-4317-30010.hang track=catalog.json error=subscribe abandoned before it was accepted
+subscribe start: id=2 broadcast=smoke-rust-4172-31102.hang track=catalog.json
+subscribe error: id=2 broadcast=smoke-rust-4172-31102.hang track=catalog.json error=subscribe abandoned before it was accepted
