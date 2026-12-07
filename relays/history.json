@@ -1,7 +1,7 @@
 [
   {
-    "generated": "2026-12-06T17:12:33Z",
-    "run_url": "https://github.com/barafael/moq/actions/runs/47675979773",
+    "generated": "2026-12-07T21:59:11Z",
+    "run_url": "https://github.com/barafael/moq/actions/runs/47925006756",
     "endpoints": {
       "moqt://aiomoqt-relay.marzresearch.net:4443": {
         "ok": true,
@@ -12,11 +12,11 @@
         "total": 1
       },
       "https://aiomoqt-relay.marzresearch.net:4443/": {
-        "ok": true,
+        "ok": false,
         "versions": [
           "moq-transport-22"
         ],
-        "passed": 6,
+        "passed": 4,
         "total": 6
       },
       "https://lminiero.it:9000": {
@@ -24,23 +24,23 @@
         "versions": [
           "moq-transport-22"
         ],
-        "passed": 3,
+        "passed": 4,
         "total": 6
       },
       "moqt://lminiero.it:9000": {
-        "ok": false,
+        "ok": true,
         "versions": [
           "moq-transport-22"
         ],
-        "passed": 0,
+        "passed": 1,
         "total": 1
       },
       "https://us-west-2.relay.quicr.org:33437/relay": {
-        "ok": true,
+        "ok": false,
         "versions": [
           "moq-transport-18"
         ],
-        "passed": 6,
+        "passed": 4,
         "total": 6
       },
       "moqt://us-west-2.relay.quicr.org:33437": {
@@ -60,11 +60,11 @@
         "total": 1
       },
       "https://cdn.moq.dev/anon": {
-        "ok": true,
+        "ok": false,
         "versions": [
           "moq-lite-06"
         ],
-        "passed": 6,
+        "passed": 4,
         "total": 6
       },
       "wss://cdn.moq.dev/anon": {
@@ -77,17 +77,13 @@
       },
       "moqt://draft-14.cloudflare.mediaoverquic.com:443": {
         "ok": false,
-        "versions": [
-          "moq-transport-14"
-        ],
+        "versions": [],
         "passed": 0,
         "total": 1
       },
       "https://draft-14.cloudflare.mediaoverquic.com:443/moq": {
         "ok": false,
-        "versions": [
-          "moq-transport-14"
-        ],
+        "versions": [],
         "passed": 0,
         "total": 6
       },
@@ -100,19 +96,19 @@
         "total": 1
       },
       "https://draft-18-interop.cloudflare.mediaoverquic.com:443/moq": {
-        "ok": true,
+        "ok": false,
         "versions": [
           "moq-transport-18"
         ],
-        "passed": 6,
+        "passed": 3,
         "total": 6
       },
       "moqt://moq-ng.cloudflare.mediaoverquic.com:443": {
-        "ok": false,
+        "ok": true,
         "versions": [
           "moq-transport-22"
         ],
-        "passed": 0,
+        "passed": 1,
         "total": 1
       },
       "https://moq-ng.cloudflare.mediaoverquic.com:443": {
@@ -120,7 +116,7 @@
         "versions": [
           "moq-transport-22"
         ],
-        "passed": 3,
+        "passed": 2,
         "total": 6
       },
       "https://relay.moqtail.dev": {
@@ -128,7 +124,7 @@
         "versions": [
           "moq-transport-22"
         ],
-        "passed": 3,
+        "passed": 2,
         "total": 6
       },
       "moqt://moqt.nokiaresearch.com:8443/moq": {
@@ -156,33 +152,33 @@
         "total": 6
       },
       "https://moqx-main.ci.openmoq.org:4433/moq-relay": {
-        "ok": true,
+        "ok": false,
         "versions": [
-          "moq-transport-16"
+          "moq-transport-18"
         ],
-        "passed": 6,
+        "passed": 4,
         "total": 6
       },
       "moqt://moqx-main.ci.openmoq.org:4433": {
         "ok": true,
         "versions": [
-          "moq-transport-16"
+          "moq-transport-18"
         ],
         "passed": 1,
         "total": 1
       },
       "https://fb.mvfst.net:9448/moq-relay": {
-        "ok": true,
+        "ok": false,
         "versions": [
-          "moq-transport-16"
+          "moq-transport-18"
         ],
-        "passed": 6,
+        "passed": 4,
         "total": 6
       },
       "moqt://fb.mvfst.net:9448/moq-relay": {
         "ok": true,
         "versions": [
-          "moq-transport-16"
+          "moq-transport-18"
         ],
         "passed": 1,
         "total": 1
@@ -192,7 +188,7 @@
         "versions": [
           "moq-transport-22"
         ],
-        "passed": 5,
+        "passed": 2,
         "total": 6
       },
       "moqt://moq-relay.red5.net:4433": {
@@ -212,11 +208,11 @@
         "total": 6
       },
       "https://34-72-6-160.sslip.io:443/moq-test": {
-        "ok": true,
+        "ok": false,
         "versions": [
           "moq-lite-06"
         ],
-        "passed": 6,
+        "passed": 4,
         "total": 6
       },
       "wss://34-72-6-160.sslip.io:443/moq-test": {

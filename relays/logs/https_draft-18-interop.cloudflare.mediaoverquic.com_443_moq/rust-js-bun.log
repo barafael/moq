@@ -1,15 +1,20 @@
-https://draft-18-interop.cloudflare.mediaoverquic.com/moq connected via WebTransport
-https://draft-18-interop.cloudflare.mediaoverquic.com/moq negotiated ALPN: moqt-18
+https://draft-18-interop.cloudflare.mediaoverquic.com:443 connected via WebTransport
+https://draft-18-interop.cloudflare.mediaoverquic.com:443 negotiated ALPN: moqt-18
+peer SETUP options: vars=[] bytes=[]
 connected version=moq-transport-18
 subscribe_namespace written: requestId=0
-announced: broadcast=smoke-rust-4172-10798.hang active=true
-subscribe start: id=2 broadcast=smoke-rust-4172-10798.hang track=catalog.json
-subscribe written: id=2 broadcast=smoke-rust-4172-10798.hang track=catalog.json
-subscribe ok: id=2 broadcast=smoke-rust-4172-10798.hang track=catalog.json
-subscribe start: id=4 broadcast=smoke-rust-4172-10798.hang track=0.avc3
-subscribe written: id=4 broadcast=smoke-rust-4172-10798.hang track=0.avc3
-subscribe ok: id=4 broadcast=smoke-rust-4172-10798.hang track=0.avc3
-received 7474 bytes from smoke-rust-4172-10798.hang
-subscribe error: id=4 broadcast=smoke-rust-4172-10798.hang track=0.avc3 error=remote error: 0 (connection error: closed)
-subscribe error: id=2 broadcast=smoke-rust-4172-10798.hang track=catalog.json error=remote error: 0 (connection error: closed)
-announced: broadcast=smoke-rust-4172-10798.hang active=false
+announced: broadcast=smoke-rust-4286-11126.hang active=true
+subscribe start: id=2 broadcast=smoke-rust-4286-11126.hang track=catalog.json
+subscribe written: id=2 broadcast=smoke-rust-4286-11126.hang track=catalog.json
+subscribe ok: id=2 broadcast=smoke-rust-4286-11126.hang track=catalog.json
+joining fetch: id=4 group=10335
+subscribe start: id=6 broadcast=smoke-rust-4286-11126.hang track=0.avc3
+join head: group=10335 objects=1
+subscribe written: id=6 broadcast=smoke-rust-4286-11126.hang track=0.avc3
+subscribe ok: id=6 broadcast=smoke-rust-4286-11126.hang track=0.avc3
+joining fetch: id=8 group=63161
+received 6709 bytes from smoke-rust-4286-11126.hang
+join head: group=63161 objects=540060
+subscribe error: id=2 broadcast=smoke-rust-4286-11126.hang track=catalog.json error=remote error: 0 (connection error: closed)
+subscribe error: id=6 broadcast=smoke-rust-4286-11126.hang track=0.avc3 error=remote error: 0 (connection error: closed)
+announced: broadcast=smoke-rust-4286-11126.hang active=false

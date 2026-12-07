@@ -1,16 +1,17 @@
-publishing smoke-js-web-4172-12991.hang (fake camera, vite) to https://34-72-6-160.sslip.io:443/moq-test
+publishing smoke-js-web-4286-5690.hang (fake camera, vite) to https://34-72-6-160.sslip.io:443/moq-test
 [page] negotiated protocol: moq-lite-06
-[page] announced: prefix=
+[page] https://34-72-6-160.sslip.io:443 connected via WebTransport
+[page] https://34-72-6-160.sslip.io:443 negotiated ALPN: moq-lite-06
+[page] encoding audio {codec: opus, sampleRate: 48000, numberOfChannels: 2, bitrate: 64000, opus: Object}
 [page] announce: prefix=
-[page] announce: broadcast=smoke-js-web-4172-12991.hang active=true
-[page] track info: broadcast=smoke-js-web-4172-12991.hang track=catalog.json
-[page] track info: broadcast=smoke-js-web-4172-12991.hang track=catalog.json
-[page] publish ok: broadcast=smoke-js-web-4172-12991.hang track=catalog.json
-[page] track info: broadcast=smoke-js-web-4172-12991.hang track=video
-[page] track info: broadcast=smoke-js-web-4172-12991.hang track=video
-[page] publish ok: broadcast=smoke-js-web-4172-12991.hang track=video
-[page] subscribe update: broadcast=smoke-js-web-4172-12991.hang track=video
-[page] publish error: broadcast=smoke-js-web-4172-12991.hang track=catalog.json error=remote error: 1
-[page] datagram send stopped: sub=0 error=remote error: 1
-[page] publish error: broadcast=smoke-js-web-4172-12991.hang track=video error=The stream was aborted by the remote server
-[page] datagram send stopped: sub=1 error=The stream was aborted by the remote server
+[page] announce: broadcast=smoke-js-web-4286-5690.hang active=true identity=d37798eb0b8cbe6a63724c1747f4a6ff
+[page] track info: broadcast=smoke-js-web-4286-5690.hang track=catalog.json
+[page] publish ok: broadcast=smoke-js-web-4286-5690.hang track=catalog.json
+[page] track info: broadcast=smoke-js-web-4286-5690.hang track=audio
+[page] track info: broadcast=smoke-js-web-4286-5690.hang track=video
+[page] publish ok: broadcast=smoke-js-web-4286-5690.hang track=audio
+[page] publish ok: broadcast=smoke-js-web-4286-5690.hang track=video
+[page] subscribe update: broadcast=smoke-js-web-4286-5690.hang track=audio
+[page] subscribe update: broadcast=smoke-js-web-4286-5690.hang track=video
+[page] subscribe update: broadcast=smoke-js-web-4286-5690.hang track=audio
+[page] subscribe update: broadcast=smoke-js-web-4286-5690.hang track=video
