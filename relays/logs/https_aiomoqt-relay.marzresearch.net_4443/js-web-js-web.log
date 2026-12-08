@@ -3,19 +3,19 @@
 [page] negotiated protocol: moqt-22
 [page] https://aiomoqt-relay.marzresearch.net:4443 connected via WebTransport
 [page] https://aiomoqt-relay.marzresearch.net:4443 negotiated ALPN: moqt-22
-[page] peer SETUP options: vars=[0x6=16] bytes=[0x7:31B]
+[page] peer SETUP options: vars=[0x6=16] bytes=[0x7:17B]
 [page] subscribe_namespace written: requestId=0
-[page] announced: broadcast=smoke-js-web-4286-11721.hang active=true
-[page] subscribe start: id=2 broadcast=smoke-js-web-4286-11721.hang track=catalog.json
-[page] subscribe written: id=2 broadcast=smoke-js-web-4286-11721.hang track=catalog.json
-[page] subscribe ok: id=2 broadcast=smoke-js-web-4286-11721.hang track=catalog.json
-[page] received catalog hang smoke-js-web-4286-11721.hang {video: Object, audio: Object, sync: Object}
-[page] subscribe start: id=4 broadcast=smoke-js-web-4286-11721.hang track=audio
-[page] subscribe start: id=6 broadcast=smoke-js-web-4286-11721.hang track=video
-[page] join head: group=475 objects=1
-[page] subscribe written: id=4 broadcast=smoke-js-web-4286-11721.hang track=audio
-[page] subscribe written: id=6 broadcast=smoke-js-web-4286-11721.hang track=video
-[page] subscribe ok: id=4 broadcast=smoke-js-web-4286-11721.hang track=audio
-[page] subscribe ok: id=6 broadcast=smoke-js-web-4286-11721.hang track=video
-[page] join head: group=483700 objects=300101
-decoded 0 frames from smoke-js-web-4286-11721.hang (vite)
+[page] announced: broadcast=smoke-js-web-4383-28061.hang active=true
+[page] subscribe start: id=2 broadcast=smoke-js-web-4383-28061.hang track=catalog.json
+[page] subscribe written: id=2 broadcast=smoke-js-web-4383-28061.hang track=catalog.json
+[page] subscribe ok: id=2 broadcast=smoke-js-web-4383-28061.hang track=catalog.json
+[page] received catalog hang smoke-js-web-4383-28061.hang {video: Object, audio: Object, sync: Object}
+[page] subscribe start: id=4 broadcast=smoke-js-web-4383-28061.hang track=audio
+[page] subscribe start: id=6 broadcast=smoke-js-web-4383-28061.hang track=video
+[page] join head: group=521 objects=1
+[page] subscribe written: id=4 broadcast=smoke-js-web-4383-28061.hang track=audio
+[page] subscribe written: id=6 broadcast=smoke-js-web-4383-28061.hang track=video
+[page] subscribe ok: id=4 broadcast=smoke-js-web-4383-28061.hang track=audio
+[page] subscribe ok: id=6 broadcast=smoke-js-web-4383-28061.hang track=video
+[page] join head: group=619300 objects=48701
+decoded 0 frames from smoke-js-web-4383-28061.hang (vite)

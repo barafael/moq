@@ -1,7 +1,7 @@
 [
   {
-    "generated": "2026-12-07T21:59:11Z",
-    "run_url": "https://github.com/barafael/moq/actions/runs/47925006756",
+    "generated": "2026-12-08T20:40:17Z",
+    "run_url": "https://github.com/barafael/moq/actions/runs/48150617796",
     "endpoints": {
       "moqt://aiomoqt-relay.marzresearch.net:4443": {
         "ok": true,
@@ -100,7 +100,7 @@
         "versions": [
           "moq-transport-18"
         ],
-        "passed": 3,
+        "passed": 4,
         "total": 6
       },
       "moqt://moq-ng.cloudflare.mediaoverquic.com:443": {
