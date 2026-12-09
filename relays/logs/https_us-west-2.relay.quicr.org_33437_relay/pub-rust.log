@@ -1,10 +1,10 @@
-[2m2026-12-08T20:23:49.138562Z[0m [32m INFO[0m [2mmoq_relay::cluster[0m[2m:[0m cluster initialized [3mhop_id[0m[2m=[0m4662278931863919
-[2m2026-12-08T20:23:49.150178Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP receive buffer is smaller than requested; raise `net.core.rmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m1048576
-[2m2026-12-08T20:23:49.150191Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP send buffer is smaller than requested; raise `net.core.wmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m4194304
-[2m2026-12-08T20:23:49.150375Z[0m [32m INFO[0m [2mmoq_relay::cluster[0m[2m:[0m no cluster peers configured; running standalone
-[2m2026-12-08T20:23:49.150460Z[0m [32m INFO[0m [2mmoq[0m[2m:[0m publisher identity [3midentity[0m[2m=[0mfb5870df1a2e8ea090ecdb0fd7543133
-[2m2026-12-08T20:23:49.150837Z[0m [32m INFO[0m [2mmoq_net::reconnect[0m[2m:[0m connecting [3mpeer[0m[2m=[0mhttps://us-west-2.relay.quicr.org:33437
-[2m2026-12-08T20:23:49.382832Z[0m [32m INFO[0m [2mmoq_tokio::client[0m[2m:[0m connected [3mversion[0m[2m=[0mmoq-transport-18 [3mtransport[0m[2m=[0mwebtransport
-[2m2026-12-08T20:23:49.382868Z[0m [32m INFO[0m [2mmoq_tokio::connection[0m[2m:[0m connected [3mpeer[0m[2m=[0mhttps://us-west-2.relay.quicr.org:33437 [3mtransport[0m[2m=[0mwebtransport
-[2m2026-12-08T20:23:54.243518Z[0m [33m WARN[0m [2mmoq_mux::catalog::interval[0m[2m:[0m a track's groups are longer than the declared join interval; HLS lists them as overruns [3minterval[0m[2m=[0m952.89ms [3mdeclared[0m[2m=[0m952.356ms
-[2m2026-12-08T20:24:20.378636Z[0m [32m INFO[0m [2mmoq::publish[0m[2m:[0m input ended; serving the finished broadcast [3mlinger[0m[2m=[0m30s
+[2m2026-12-09T23:21:44.441889Z[0m [32m INFO[0m [2mmoq_relay::cluster[0m[2m:[0m cluster initialized [3mhop_id[0m[2m=[0m1502963136485279
+[2m2026-12-09T23:21:44.445600Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP receive buffer is smaller than requested; raise `net.core.rmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m1048576
+[2m2026-12-09T23:21:44.445614Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP send buffer is smaller than requested; raise `net.core.wmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m4194304
+[2m2026-12-09T23:21:44.445801Z[0m [32m INFO[0m [2mmoq_relay::cluster[0m[2m:[0m no cluster peers configured; running standalone
+[2m2026-12-09T23:21:44.445883Z[0m [32m INFO[0m [2mmoq_net::reconnect[0m[2m:[0m connecting [3mpeer[0m[2m=[0mhttps://us-west-2.relay.quicr.org:33437
+[2m2026-12-09T23:21:44.446132Z[0m [32m INFO[0m [2mmoq[0m[2m:[0m publisher identity [3midentity[0m[2m=[0mb8bc4ce49a8579e7c616e16170d1f27b
+[2m2026-12-09T23:21:44.742879Z[0m [32m INFO[0m [2mmoq_tokio::client[0m[2m:[0m connected [3mversion[0m[2m=[0mmoq-transport-18 [3mtransport[0m[2m=[0mwebtransport
+[2m2026-12-09T23:21:44.742890Z[0m [32m INFO[0m [2mmoq_tokio::connection[0m[2m:[0m connected [3mpeer[0m[2m=[0mhttps://us-west-2.relay.quicr.org:33437 [3mtransport[0m[2m=[0mwebtransport
+[2m2026-12-09T23:21:49.534748Z[0m [33m WARN[0m [2mmoq_mux::catalog::interval[0m[2m:[0m a track's groups are longer than the declared join interval; HLS lists them as overruns [3minterval[0m[2m=[0m952.467ms [3mdeclared[0m[2m=[0m952.373ms
+[2m2026-12-09T23:22:15.265709Z[0m [32m INFO[0m [2mmoq::publish[0m[2m:[0m input ended; serving the finished broadcast [3mlinger[0m[2m=[0m30s

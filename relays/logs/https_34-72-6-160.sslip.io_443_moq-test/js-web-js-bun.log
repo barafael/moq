@@ -1,13 +1,13 @@
 https://34-72-6-160.sslip.io:443 connected via WebTransport
 https://34-72-6-160.sslip.io:443 negotiated ALPN: moq-lite-06
 connected version=moq-lite-06
-announced: prefix=smoke-js-web-4383-24767.hang
+announced: prefix=smoke-js-web-4339-15660.hang
 announce: prefix=
-announced: broadcast=smoke-js-web-4383-24767.hang active=true identity=87f6559052aee2857c9f9a416a09642c
-subscribe start: id=0 broadcast=smoke-js-web-4383-24767.hang track=catalog.json
-subscribe ok: id=0 broadcast=smoke-js-web-4383-24767.hang track=catalog.json
-subscribe start: id=1 broadcast=smoke-js-web-4383-24767.hang track=video
-subscribe ok: id=1 broadcast=smoke-js-web-4383-24767.hang track=video
-received 7036 bytes from smoke-js-web-4383-24767.hang
-subscribe error: id=1 broadcast=smoke-js-web-4383-24767.hang track=video error=remote error: 0 (connection error: closed)
-subscribe error: id=0 broadcast=smoke-js-web-4383-24767.hang track=catalog.json error=remote error: 0 (connection error: closed)
+announced: broadcast=smoke-js-web-4339-15660.hang active=true identity=f3588f1365ff894eaac4af054cd259da
+subscribe start: id=0 broadcast=smoke-js-web-4339-15660.hang track=catalog.json
+subscribe ok: id=0 broadcast=smoke-js-web-4339-15660.hang track=catalog.json
+subscribe start: id=1 broadcast=smoke-js-web-4339-15660.hang track=video
+subscribe ok: id=1 broadcast=smoke-js-web-4339-15660.hang track=video
+received 6059 bytes from smoke-js-web-4339-15660.hang
+subscribe error: id=1 broadcast=smoke-js-web-4339-15660.hang track=video error=remote error: 0 (connection error: closed)
+subscribe error: id=0 broadcast=smoke-js-web-4339-15660.hang track=catalog.json error=remote error: 0 (connection error: closed)

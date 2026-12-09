@@ -1,65 +1,12 @@
 [page] No available adapters.
 [page] [video] rendering with Canvas2D: no adapter
-[page] negotiated protocol: moqt-22
-[page] https://moq-relay.red5.net:4433 connected via WebTransport
-[page] https://moq-relay.red5.net:4433 negotiated ALPN: moqt-22
-[page] peer SETUP options: vars=[] bytes=[]
-[page] subscribe_namespace written: requestId=0
-[page] announced: broadcast=smoke-rust-4383-20508.hang active=true
-[page] subscribe start: id=2 broadcast=smoke-rust-4383-20508.hang track=catalog.json
-[page] subscribe written: id=2 broadcast=smoke-rust-4383-20508.hang track=catalog.json
-[page] subscribe ok: id=2 broadcast=smoke-rust-4383-20508.hang track=catalog.json
-[page] received catalog hang smoke-rust-4383-20508.hang {video: Object, sync: Object}
-[page] subscribe start: id=4 broadcast=smoke-rust-4383-20508.hang track=0.avc3
-[page] join head: group=10354 objects=1
-[page] subscribe written: id=4 broadcast=smoke-rust-4383-20508.hang track=0.avc3
-[page] connection closed, reconnecting: remote error: 3 (FETCH object 758795 precedes prior object 791134 in group 66617)
-[page] subscribe_namespace error: The session is closed. (source=session)
-[page] announced: broadcast=smoke-rust-4383-20508.hang active=false
-[page] subscribe error: id=2 broadcast=smoke-rust-4383-20508.hang track=catalog.json error=remote error: 3 (FETCH object 758795 precedes prior object 791134 in group 66617)
-[page] subscribe error: id=4 broadcast=smoke-rust-4383-20508.hang track=0.avc3 error=remote error: 3 (FETCH object 758795 precedes prior object 791134 in group 66617)
-[page] negotiated protocol: moqt-22
-[page] https://moq-relay.red5.net:4433 connected via WebTransport
-[page] https://moq-relay.red5.net:4433 negotiated ALPN: moqt-22
-[page] peer SETUP options: vars=[] bytes=[]
-[page] subscribe_namespace written: requestId=0
-[page] announced: broadcast=smoke-rust-4383-20508.hang active=true
-[page] subscribe start: id=2 broadcast=smoke-rust-4383-20508.hang track=catalog.json
-[page] subscribe written: id=2 broadcast=smoke-rust-4383-20508.hang track=catalog.json
-[page] subscribe ok: id=2 broadcast=smoke-rust-4383-20508.hang track=catalog.json
-[page] received catalog hang smoke-rust-4383-20508.hang {video: Object, sync: Object}
-[page] subscribe start: id=4 broadcast=smoke-rust-4383-20508.hang track=0.avc3
-[page] join head: group=10354 objects=1
-[page] subscribe written: id=4 broadcast=smoke-rust-4383-20508.hang track=0.avc3
-[page] received catalog hang smoke-rust-4383-20508.hang {video: Object, sync: Object}
-[page] subscribe ok: id=4 broadcast=smoke-rust-4383-20508.hang track=0.avc3
-[page] join head: group=1968047 objects=1
-[page] received catalog hang smoke-rust-4383-20508.hang {video: Object, sync: Object}
-[page] received catalog hang smoke-rust-4383-20508.hang {video: Object, sync: Object}
-[page] dropping a group with no head: alias=7 group=3872751
-[page] dropping a group with no head: alias=7 group=4825400
-[page] dropping a group with no head: alias=7 group=5777386
-[page] dropping a group with no head: alias=7 group=6729800
-[page] dropping a group with no head: alias=7 group=7682163
-[page] received catalog hang smoke-rust-4383-20508.hang {video: Object, sync: Object}
-[page] dropping a group with no head: alias=7 group=9576106
-[page] received catalog hang smoke-rust-4383-20508.hang {video: Object, sync: Object}
-[page] dropping a group with no head: alias=7 group=11575999
-[page] dropping a group with no head: alias=7 group=12576005
-[page] dropping a group with no head: alias=7 group=13576007
-[page] dropping a group with no head: alias=7 group=14575953
-[page] dropping a group with no head: alias=7 group=15575984
-[page] dropping a group with no head: alias=7 group=16575958
-[page] dropping a group with no head: alias=7 group=18575947
-[page] dropping a group with no head: alias=7 group=19576007
-[page] dropping a group with no head: alias=7 group=20576197
-[page] dropping a group with no head: alias=7 group=21576252
-[page] dropping a group with no head: alias=7 group=22576004
-[page] dropping a group with no head: alias=7 group=23576170
-[page] dropping a group with no head: alias=7 group=24576235
-[page] dropping a group with no head: alias=7 group=25575941
-[page] dropping a group with no head: alias=7 group=26575967
-[page] dropping a group with no head: alias=7 group=27575959
-[page] dropping a group with no head: alias=7 group=28576121
-[page] dropping a group with no head: alias=7 group=29576020
-decoded 0 frames from smoke-rust-4383-20508.hang (vite)
+[page] https://moq-relay.red5.net:4433 WebTransport not open after 500ms; dialing a second
+[page] Failed to establish a connection to https://moq-relay.red5.net:4433/moq: net::ERR_QUIC_PROTOCOL_ERROR.QUIC_NETWORK_IDLE_TIMEOUT (No recent network activity after 4001681us. Timeout:4s num_undecryptable_packets: 0 {}).
+[page] Failed to establish a connection to https://moq-relay.red5.net:4433/moq: net::ERR_QUIC_PROTOCOL_ERROR.QUIC_NETWORK_IDLE_TIMEOUT (No recent network activity after 4000375us. Timeout:4s num_undecryptable_packets: 0 {}).
+[page] connection failed, not retrying: Error: no transport connected: WebSocket is disabled for this relay; Opening handshake failed.
+    at http://localhost:43235/assets/index-DyXZtlGF.js:1:530885
+    at async y6 (http://localhost:43235/assets/index-DyXZtlGF.js:1:530744)
+    at async v6 (http://localhost:43235/assets/index-DyXZtlGF.js:1:529333)
+    at async h6 (http://localhost:43235/assets/index-DyXZtlGF.js:1:527918)
+    at async http://localhost:43235/assets/index-DyXZtlGF.js:1:628327
+decoded 0 frames from smoke-rust-4339-24259.hang (vite)
