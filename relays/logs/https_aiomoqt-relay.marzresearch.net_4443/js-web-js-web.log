@@ -1,22 +1,22 @@
+[page] No available adapters.
+[page] [video] rendering with Canvas2D: no adapter
 [page] negotiated protocol: moqt-22
 [page] https://aiomoqt-relay.marzresearch.net:4443 connected via WebTransport
 [page] https://aiomoqt-relay.marzresearch.net:4443 negotiated ALPN: moqt-22
 [page] peer SETUP options: vars=[0x6=16] bytes=[0x7:17B, 0xa11c1d:16B]
 [page] subscribe_namespace written: requestId=0
-[page] No available adapters.
-[page] [video] rendering with Canvas2D: no adapter
-[page] announced: broadcast=smoke-js-web-4339-19862.hang active=true
-[page] subscribe start: id=2 broadcast=smoke-js-web-4339-19862.hang track=catalog.json
-[page] subscribe written: id=2 broadcast=smoke-js-web-4339-19862.hang track=catalog.json
-[page] subscribe ok: id=2 broadcast=smoke-js-web-4339-19862.hang track=catalog.json
-[page] received catalog hang smoke-js-web-4339-19862.hang {video: Object, audio: Object, sync: Object}
-[page] subscribe start: id=4 broadcast=smoke-js-web-4339-19862.hang track=audio
-[page] subscribe start: id=6 broadcast=smoke-js-web-4339-19862.hang track=video
-[page] join head: group=695 objects=1
-[page] subscribe written: id=4 broadcast=smoke-js-web-4339-19862.hang track=audio
-[page] subscribe written: id=6 broadcast=smoke-js-web-4339-19862.hang track=video
-[page] subscribe ok: id=6 broadcast=smoke-js-web-4339-19862.hang track=video
-[page] subscribe ok: id=4 broadcast=smoke-js-web-4339-19862.hang track=audio
+[page] announced: broadcast=smoke-js-web-4352-25872.hang active=true
+[page] subscribe start: id=2 broadcast=smoke-js-web-4352-25872.hang track=catalog.json
+[page] subscribe written: id=2 broadcast=smoke-js-web-4352-25872.hang track=catalog.json
+[page] subscribe ok: id=2 broadcast=smoke-js-web-4352-25872.hang track=catalog.json
+[page] received catalog hang smoke-js-web-4352-25872.hang {video: Object, audio: Object, sync: Object}
+[page] subscribe start: id=4 broadcast=smoke-js-web-4352-25872.hang track=audio
+[page] subscribe start: id=6 broadcast=smoke-js-web-4352-25872.hang track=video
+[page] join head: group=528 objects=1
+[page] subscribe written: id=4 broadcast=smoke-js-web-4352-25872.hang track=audio
+[page] subscribe written: id=6 broadcast=smoke-js-web-4352-25872.hang track=video
+[page] subscribe ok: id=4 broadcast=smoke-js-web-4352-25872.hang track=audio
+[page] subscribe ok: id=6 broadcast=smoke-js-web-4352-25872.hang track=video
 [page] a head with an End of Range cannot be stitched, joining at the next whole group
-[page] dropping a group with no head: alias=1 group=675100 start=399500
-decoded 0 frames from smoke-js-web-4339-19862.hang (vite)
+[page] dropping a group with no head: alias=2 group=527800 start=350300
+decoded 0 frames from smoke-js-web-4352-25872.hang (vite)
