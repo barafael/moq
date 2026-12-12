@@ -1,10 +1,10 @@
-[2m2026-12-11T01:30:02.395492Z[0m [32m INFO[0m [2mmoq_relay::cluster[0m[2m:[0m cluster initialized [3mhop_id[0m[2m=[0m141177677378113
-[2m2026-12-11T01:30:02.406522Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP receive buffer is smaller than requested; raise `net.core.rmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m1048576
-[2m2026-12-11T01:30:02.406548Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP send buffer is smaller than requested; raise `net.core.wmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m4194304
-[2m2026-12-11T01:30:02.406825Z[0m [32m INFO[0m [2mmoq_relay::cluster[0m[2m:[0m no cluster peers configured; running standalone
-[2m2026-12-11T01:30:02.406942Z[0m [32m INFO[0m [2mmoq_net::reconnect[0m[2m:[0m connecting [3mpeer[0m[2m=[0mhttps://relay.moqtail.dev
-[2m2026-12-11T01:30:02.409335Z[0m [32m INFO[0m [2mmoq[0m[2m:[0m publisher identity [3midentity[0m[2m=[0m6c54c63cc37caaa39650c32b6fa0f1a7
-[2m2026-12-11T01:30:02.528949Z[0m [32m INFO[0m [2mmoq_tokio::client[0m[2m:[0m connected [3mversion[0m[2m=[0mmoq-transport-22 [3mtransport[0m[2m=[0mwebtransport
-[2m2026-12-11T01:30:02.528989Z[0m [32m INFO[0m [2mmoq_tokio::connection[0m[2m:[0m connected [3mpeer[0m[2m=[0mhttps://relay.moqtail.dev [3mtransport[0m[2m=[0mwebtransport
-[2m2026-12-11T01:30:07.503724Z[0m [33m WARN[0m [2mmoq_mux::catalog::interval[0m[2m:[0m a track's groups are longer than the declared join interval; HLS lists them as overruns [3minterval[0m[2m=[0m952.427ms [3mdeclared[0m[2m=[0m952.297ms
-[2m2026-12-11T01:30:33.615602Z[0m [32m INFO[0m [2mmoq::publish[0m[2m:[0m input ended; serving the finished broadcast [3mlinger[0m[2m=[0m30s
+[2m2026-12-12T01:29:06.240131Z[0m [32m INFO[0m [2mmoq_relay::cluster[0m[2m:[0m cluster initialized [3mhop_id[0m[2m=[0m7624851530646786
+[2m2026-12-12T01:29:06.243070Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP receive buffer is smaller than requested; raise `net.core.rmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m4194304
+[2m2026-12-12T01:29:06.243084Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP send buffer is smaller than requested; raise `net.core.wmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m4194304
+[2m2026-12-12T01:29:06.243270Z[0m [32m INFO[0m [2mmoq_relay::cluster[0m[2m:[0m no cluster peers configured; running standalone
+[2m2026-12-12T01:29:06.243341Z[0m [32m INFO[0m [2mmoq[0m[2m:[0m publisher identity [3midentity[0m[2m=[0m2c9fd4453d95b574b4a12932c627e178
+[2m2026-12-12T01:29:06.243832Z[0m [32m INFO[0m [2mmoq_net::reconnect[0m[2m:[0m connecting [3mpeer[0m[2m=[0mhttps://relay.moqtail.dev
+[2m2026-12-12T01:29:06.447822Z[0m [32m INFO[0m [2mmoq_tokio::client[0m[2m:[0m connected [3mversion[0m[2m=[0mmoq-transport-22 [3mtransport[0m[2m=[0mwebtransport
+[2m2026-12-12T01:29:06.447837Z[0m [32m INFO[0m [2mmoq_tokio::connection[0m[2m:[0m connected [3mpeer[0m[2m=[0mhttps://relay.moqtail.dev [3mtransport[0m[2m=[0mwebtransport
+[2m2026-12-12T01:29:15.145474Z[0m [33m WARN[0m [2mmoq_mux::catalog::interval[0m[2m:[0m a track's groups are longer than the declared join interval; HLS lists them as overruns [3minterval[0m[2m=[0m952.715ms [3mdeclared[0m[2m=[0m952.548ms
+[2m2026-12-12T01:29:37.114177Z[0m [32m INFO[0m [2mmoq::publish[0m[2m:[0m input ended; serving the finished broadcast [3mlinger[0m[2m=[0m30s

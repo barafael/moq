@@ -3,21 +3,22 @@
 [page] negotiated protocol: moq-lite-06
 [page] https://34-72-6-160.sslip.io:443 connected via WebTransport
 [page] https://34-72-6-160.sslip.io:443 negotiated ALPN: moq-lite-06
-[page] announced: prefix=smoke-rust-4352-26459.hang
+[page] announced: prefix=smoke-rust-4520-16266.hang
+[page] announced: broadcast=smoke-rust-4520-16266.hang active=true identity=b606df2fd2bc848ad21326fad077a404
+[page] subscribe start: id=0 broadcast=smoke-rust-4520-16266.hang track=catalog.json
 [page] announce: prefix=
-[page] announced: broadcast=smoke-rust-4352-26459.hang active=true identity=59efc479df67f0c011dc4642823c77e7
-[page] subscribe start: id=0 broadcast=smoke-rust-4352-26459.hang track=catalog.json
-[page] subscribe ok: id=0 broadcast=smoke-rust-4352-26459.hang track=catalog.json
-[page] received catalog hang smoke-rust-4352-26459.hang {video: Object, sync: Object}
-[page] subscribe start: id=1 broadcast=smoke-rust-4352-26459.hang track=0.avc3
-[page] subscribe ok: id=1 broadcast=smoke-rust-4352-26459.hang track=0.avc3
-[page] subscribe update: id=1 broadcast=smoke-rust-4352-26459.hang track=0.avc3
-[page] received catalog hang smoke-rust-4352-26459.hang {video: Object, sync: Object}
-[page] subscribe update: id=1 broadcast=smoke-rust-4352-26459.hang track=0.avc3
-[page] received catalog hang smoke-rust-4352-26459.hang {video: Object, sync: Object}
-[page] received catalog hang smoke-rust-4352-26459.hang {video: Object, sync: Object}
-[page] subscribe update: id=1 broadcast=smoke-rust-4352-26459.hang track=0.avc3
-[page] subscribe update: id=1 broadcast=smoke-rust-4352-26459.hang track=0.avc3
-[page] received catalog hang smoke-rust-4352-26459.hang {video: Object, sync: Object}
-[page] received catalog hang smoke-rust-4352-26459.hang {video: Object, sync: Object}
-decoded 0 frames from smoke-rust-4352-26459.hang (vite)
+[page] subscribe ok: id=0 broadcast=smoke-rust-4520-16266.hang track=catalog.json
+[page] received catalog hang smoke-rust-4520-16266.hang {video: Object, sync: Object}
+[page] subscribe start: id=1 broadcast=smoke-rust-4520-16266.hang track=0.avc3
+[page] subscribe ok: id=1 broadcast=smoke-rust-4520-16266.hang track=0.avc3
+[page] subscribe update: id=1 broadcast=smoke-rust-4520-16266.hang track=0.avc3
+[page] received catalog hang smoke-rust-4520-16266.hang {video: Object, sync: Object}
+[page] subscribe update: id=1 broadcast=smoke-rust-4520-16266.hang track=0.avc3
+[page] received catalog hang smoke-rust-4520-16266.hang {video: Object, sync: Object}
+[page] received catalog hang smoke-rust-4520-16266.hang {video: Object, sync: Object}
+[page] subscribe update: id=1 broadcast=smoke-rust-4520-16266.hang track=0.avc3
+[page] subscribe update: id=1 broadcast=smoke-rust-4520-16266.hang track=0.avc3
+[page] received catalog hang smoke-rust-4520-16266.hang {video: Object, sync: Object}
+[page] received catalog hang smoke-rust-4520-16266.hang {video: Object, sync: Object}
+[page] subscribe update: id=1 broadcast=smoke-rust-4520-16266.hang track=0.avc3
+decoded 0 frames from smoke-rust-4520-16266.hang (vite)

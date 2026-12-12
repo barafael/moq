@@ -5,30 +5,32 @@
 [page] https://us-west-2.relay.quicr.org:33437 negotiated ALPN: moqt-18
 [page] peer SETUP options: vars=[] bytes=[0xf1:22B]
 [page] subscribe_namespace written: requestId=0
-[page] announced: broadcast=smoke-js-web-4352-11554.hang active=true
-[page] subscribe start: id=2 broadcast=smoke-js-web-4352-11554.hang track=catalog.json
-[page] subscribe written: id=2 broadcast=smoke-js-web-4352-11554.hang track=catalog.json
-[page] subscribe ok: id=2 broadcast=smoke-js-web-4352-11554.hang track=catalog.json
-[page] received catalog hang smoke-js-web-4352-11554.hang {video: Object, audio: Object, sync: Object}
-[page] subscribe start: id=4 broadcast=smoke-js-web-4352-11554.hang track=audio
-[page] subscribe start: id=6 broadcast=smoke-js-web-4352-11554.hang track=video
-[page] subscribe written: id=4 broadcast=smoke-js-web-4352-11554.hang track=audio
-[page] subscribe written: id=6 broadcast=smoke-js-web-4352-11554.hang track=video
-[page] subscribe ok: id=4 broadcast=smoke-js-web-4352-11554.hang track=audio
-[page] subscribe ok: id=6 broadcast=smoke-js-web-4352-11554.hang track=video
-[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 47499
+[page] announced: broadcast=smoke-js-web-4520-32217.hang active=true
+[page] subscribe start: id=2 broadcast=smoke-js-web-4520-32217.hang track=catalog.json
+[page] subscribe written: id=2 broadcast=smoke-js-web-4520-32217.hang track=catalog.json
+[page] subscribe ok: id=2 broadcast=smoke-js-web-4520-32217.hang track=catalog.json
+[page] received catalog hang smoke-js-web-4520-32217.hang {video: Object, audio: Object, sync: Object}
+[page] subscribe start: id=4 broadcast=smoke-js-web-4520-32217.hang track=audio
+[page] subscribe start: id=6 broadcast=smoke-js-web-4520-32217.hang track=video
+[page] subscribe written: id=4 broadcast=smoke-js-web-4520-32217.hang track=audio
+[page] subscribe ok: id=4 broadcast=smoke-js-web-4520-32217.hang track=audio
+[page] subscribe written: id=6 broadcast=smoke-js-web-4520-32217.hang track=video
+[page] subscribe ok: id=6 broadcast=smoke-js-web-4520-32217.hang track=video
+[page] joining fetch: id=8 group=490200
+[page] a gap in the head cannot be stitched, joining at the next whole group
+[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 98100
+[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 50299
+[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 50299
+[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 49999
+[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 50199
+[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 50299
+[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 49999
+[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 50199
+[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 49799
+[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 49699
+[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 49999
+[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 49999
+[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 49799
+[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 49799
 [page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 50799
-[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 49799
-[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 49799
-[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 50799
-[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 49799
-[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 49699
-[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 49699
-[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 49799
-[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 49799
-[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 49699
-[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 49699
-[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 49599
-[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 49799
-[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 50799
-decoded 0 frames from smoke-js-web-4352-11554.hang (vite)
+decoded 0 frames from smoke-js-web-4520-32217.hang (vite)
