@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-12T01:40:33Z",
-  "run_url": "https://github.com/barafael/moq/actions/runs/48912142695",
+  "generated": "2026-12-13T00:14:02Z",
+  "run_url": "https://github.com/barafael/moq/actions/runs/49042690893",
   "registry": "https://raw.githubusercontent.com/englishm/moq-interop-runner/main/implementations.json",
   "pairs": [
     "rust → rust",
@@ -198,7 +198,7 @@
           "status": "FAIL",
           "pub_version": "moq-transport-18",
           "sub_version": "moq-transport-18",
-          "reason": "SUBSCRIBE_OK for 0.avc3, no objects",
+          "reason": "SUBSCRIBE_OK for 0.avc3, only headless groups",
           "sub_log": "https_us-west-2.relay.quicr.org_33437_relay/rust-js-web.log",
           "pub_log": "https_us-west-2.relay.quicr.org_33437_relay/pub-rust.log"
         },
@@ -222,7 +222,7 @@
           "status": "FAIL",
           "pub_version": "moq-transport-18",
           "sub_version": "moq-transport-18",
-          "reason": "SUBSCRIBE_OK for video, no objects",
+          "reason": "SUBSCRIBE_OK for video, only headless groups",
           "sub_log": "https_us-west-2.relay.quicr.org_33437_relay/js-web-js-web.log",
           "pub_log": "https_us-west-2.relay.quicr.org_33437_relay/pub-js-web.log"
         },
@@ -265,13 +265,13 @@
       "required": true,
       "ok": true,
       "versions": [
-        "moq-lite-07"
+        "moq-lite-06"
       ],
       "cells": {
         "rust → rust": {
           "status": "PASS",
-          "pub_version": "moq-lite-07",
-          "sub_version": "moq-lite-07",
+          "pub_version": "moq-lite-06",
+          "sub_version": "moq-lite-06",
           "reason": "",
           "sub_log": "moqt_cdn.moq.dev_443_anon/rust-rust.log",
           "pub_log": "moqt_cdn.moq.dev_443_anon/pub-rust.log"
@@ -286,13 +286,12 @@
       "required": true,
       "ok": false,
       "versions": [
-        "moq-lite-06",
-        "moq-lite-07"
+        "moq-lite-06"
       ],
       "cells": {
         "rust → rust": {
           "status": "PASS",
-          "pub_version": "moq-lite-07",
+          "pub_version": "moq-lite-06",
           "sub_version": "moq-lite-06",
           "reason": "",
           "sub_log": "https_cdn.moq.dev_anon/rust-rust.log",
@@ -300,23 +299,23 @@
         },
         "rust → js-web": {
           "status": "FAIL",
-          "pub_version": "moq-lite-07",
-          "sub_version": "moq-lite-07",
+          "pub_version": "moq-lite-06",
+          "sub_version": "moq-lite-06",
           "reason": "SUBSCRIBE_OK for 0.avc3, no objects",
           "sub_log": "https_cdn.moq.dev_anon/rust-js-web.log",
           "pub_log": "https_cdn.moq.dev_anon/pub-rust.log"
         },
         "rust → js-bun": {
           "status": "PASS",
-          "pub_version": "moq-lite-07",
-          "sub_version": "moq-lite-07",
+          "pub_version": "moq-lite-06",
+          "sub_version": "moq-lite-06",
           "reason": "",
           "sub_log": "https_cdn.moq.dev_anon/rust-js-bun.log",
           "pub_log": "https_cdn.moq.dev_anon/pub-rust.log"
         },
         "js-web → rust": {
           "status": "PASS",
-          "pub_version": "moq-lite-07",
+          "pub_version": "moq-lite-06",
           "sub_version": "moq-lite-06",
           "reason": "",
           "sub_log": "https_cdn.moq.dev_anon/js-web-rust.log",
@@ -324,7 +323,7 @@
         },
         "js-web → js-web": {
           "status": "FAIL",
-          "pub_version": "moq-lite-07",
+          "pub_version": "moq-lite-06",
           "sub_version": "moq-lite-06",
           "reason": "SUBSCRIBE_OK for video, no objects",
           "sub_log": "https_cdn.moq.dev_anon/js-web-js-web.log",
@@ -332,8 +331,8 @@
         },
         "js-web → js-bun": {
           "status": "PASS",
-          "pub_version": "moq-lite-07",
-          "sub_version": "moq-lite-07",
+          "pub_version": "moq-lite-06",
+          "sub_version": "moq-lite-06",
           "reason": "",
           "sub_log": "https_cdn.moq.dev_anon/js-web-js-bun.log",
           "pub_log": "https_cdn.moq.dev_anon/pub-js-web.log"
@@ -507,15 +506,15 @@
           "status": "FAIL",
           "pub_version": "moq-transport-18",
           "sub_version": "moq-transport-18",
-          "reason": "SUBSCRIBE_OK for video, only headless groups: joining FETCH failed, joining at the next whole group: joining FETCH refused: not_supported (code=3) FETCH is not supported",
+          "reason": "SUBSCRIBE_OK for catalog.json, no objects",
           "sub_log": "https_draft-18-interop.cloudflare.mediaoverquic.com_443_moq/js-web-js-web.log",
           "pub_log": "https_draft-18-interop.cloudflare.mediaoverquic.com_443_moq/pub-js-web.log"
         },
         "js-web → js-bun": {
-          "status": "PASS",
+          "status": "FAIL",
           "pub_version": "moq-transport-18",
           "sub_version": "moq-transport-18",
-          "reason": "",
+          "reason": "SUBSCRIBE_OK for catalog.json, no objects: error: timed out waiting for data",
           "sub_log": "https_draft-18-interop.cloudflare.mediaoverquic.com_443_moq/js-web-js-bun.log",
           "pub_log": "https_draft-18-interop.cloudflare.mediaoverquic.com_443_moq/pub-js-web.log"
         }
@@ -589,7 +588,7 @@
           "status": "FAIL",
           "pub_version": "moq-transport-22",
           "sub_version": "moq-transport-22",
-          "reason": "SUBSCRIBE_OK for catalog.json, only headless groups",
+          "reason": "SUBSCRIBE_OK for video, only headless groups",
           "sub_log": "https_moq-ng.cloudflare.mediaoverquic.com_443/js-web-js-web.log",
           "pub_log": "https_moq-ng.cloudflare.mediaoverquic.com_443/pub-js-web.log"
         },
@@ -658,7 +657,7 @@
           "status": "FAIL",
           "pub_version": "moq-transport-22",
           "sub_version": "moq-transport-22",
-          "reason": "SUBSCRIBE_OK for catalog.json, only headless groups: error: timed out waiting for data",
+          "reason": "SUBSCRIBE_OK for catalog.json, no objects: error: timed out waiting for data",
           "sub_log": "https_relay.moqtail.dev/js-web-js-bun.log",
           "pub_log": "https_relay.moqtail.dev/pub-js-web.log"
         }
@@ -782,7 +781,7 @@
           "status": "FAIL",
           "pub_version": "",
           "sub_version": "",
-          "reason": "not connected: Failed to establish a connection to https://moqt.nokiaresearch.com:4443/moq: net::ERR_CONNECTION_REFUSED.",
+          "reason": "not connected: Failed to establish a connection to https://moqt.nokiaresearch.com:4443/moq: net::ERR_QUIC_PROTOCOL_ERROR.QUIC_NETWORK_IDLE_TIMEOUT (No recent network activity after 4002078us. Timeout:4s num_undecryptable_packets: 0 {}).",
           "sub_log": "https_moqt.nokiaresearch.com_4443_moq/rust-js-web.log",
           "pub_log": "https_moqt.nokiaresearch.com_4443_moq/pub-rust.log"
         },
@@ -806,7 +805,7 @@
           "status": "FAIL",
           "pub_version": "",
           "sub_version": "",
-          "reason": "not connected: Failed to establish a connection to https://moqt.nokiaresearch.com:4443/moq: net::ERR_CONNECTION_REFUSED.",
+          "reason": "not connected: Failed to establish a connection to https://moqt.nokiaresearch.com:4443/moq: net::ERR_QUIC_PROTOCOL_ERROR.QUIC_NETWORK_IDLE_TIMEOUT (No recent network activity after 4001721us. Timeout:4s num_undecryptable_packets: 0 {}).",
           "sub_log": "https_moqt.nokiaresearch.com_4443_moq/js-web-js-web.log",
           "pub_log": "https_moqt.nokiaresearch.com_4443_moq/pub-js-web.log"
         },
@@ -949,7 +948,7 @@
           "status": "FAIL",
           "pub_version": "moq-transport-18",
           "sub_version": "moq-transport-18",
-          "reason": "SUBSCRIBE_OK for video, only headless groups",
+          "reason": "SUBSCRIBE_OK for video, only headless groups: joining FETCH failed, joining at the next whole group: remote error: 1",
           "sub_log": "https_fb.mvfst.net_9448_moq-relay/js-web-js-web.log",
           "pub_log": "https_fb.mvfst.net_9448_moq-relay/pub-js-web.log"
         },
@@ -1005,7 +1004,7 @@
           "status": "FAIL",
           "pub_version": "",
           "sub_version": "",
-          "reason": "not connected: Failed to establish a connection to https://quichemoq.dev/: net::ERR_CONNECTION_REFUSED.",
+          "reason": "not connected: Failed to establish a connection to https://quichemoq.dev/: net::ERR_QUIC_PROTOCOL_ERROR.QUIC_NETWORK_IDLE_TIMEOUT (No recent network activity after 4001796us. Timeout:4s num_undecryptable_packets: 0 {}).",
           "sub_log": "https_quichemoq.dev_443/rust-js-web.log",
           "pub_log": "https_quichemoq.dev_443/pub-rust.log"
         },
@@ -1029,7 +1028,7 @@
           "status": "FAIL",
           "pub_version": "",
           "sub_version": "",
-          "reason": "not connected: Failed to establish a connection to https://quichemoq.dev/: net::ERR_CONNECTION_REFUSED.",
+          "reason": "not connected: Failed to establish a connection to https://quichemoq.dev/: net::ERR_QUIC_PROTOCOL_ERROR.QUIC_NETWORK_IDLE_TIMEOUT (No recent network activity after 4001967us. Timeout:4s num_undecryptable_packets: 0 {}).",
           "sub_log": "https_quichemoq.dev_443/js-web-js-web.log",
           "pub_log": "https_quichemoq.dev_443/pub-js-web.log"
         },
@@ -1083,7 +1082,7 @@
           "status": "FAIL",
           "pub_version": "",
           "sub_version": "",
-          "reason": "not connected: Failed to establish a connection to https://moq-relay.red5.net:4433/moq: net::ERR_CONNECTION_REFUSED.",
+          "reason": "not connected: Failed to establish a connection to https://moq-relay.red5.net:4433/moq: net::ERR_QUIC_PROTOCOL_ERROR.QUIC_NETWORK_IDLE_TIMEOUT (No recent network activity after 4002088us. Timeout:4s num_undecryptable_packets: 0 {}).",
           "sub_log": "https_moq-relay.red5.net_4433_moq/rust-js-web.log",
           "pub_log": "https_moq-relay.red5.net_4433_moq/pub-rust.log"
         },
@@ -1107,7 +1106,7 @@
           "status": "FAIL",
           "pub_version": "",
           "sub_version": "",
-          "reason": "not connected: Failed to establish a connection to https://moq-relay.red5.net:4433/moq: net::ERR_CONNECTION_REFUSED.",
+          "reason": "not connected: Failed to establish a connection to https://moq-relay.red5.net:4433/moq: net::ERR_QUIC_PROTOCOL_ERROR.QUIC_NETWORK_IDLE_TIMEOUT (No recent network activity after 4001852us. Timeout:4s num_undecryptable_packets: 0 {}).",
           "sub_log": "https_moq-relay.red5.net_4433_moq/js-web-js-web.log",
           "pub_log": "https_moq-relay.red5.net_4433_moq/pub-js-web.log"
         },
@@ -1268,7 +1267,7 @@
           "status": "FAIL",
           "pub_version": "moq-transport-22",
           "sub_version": "moq-transport-22",
-          "reason": "no SUBSCRIBE_OK for catalog.json: subscribe error: id=2 broadcast=smoke-rust-4520-16143.hang track=catalog.json error=SUBSCRIBE error: not_supported (code=3) ",
+          "reason": "no SUBSCRIBE_OK for catalog.json: subscribe error: id=2 broadcast=smoke-rust-4333-21023.hang track=catalog.json error=SUBSCRIBE error: not_supported (code=3) ",
           "sub_log": "https_interop-k7m2-prestage.ove.us-phoenix-1.oci.oraclecloud.com_4443_interop/rust-js-web.log",
           "pub_log": "https_interop-k7m2-prestage.ove.us-phoenix-1.oci.oraclecloud.com_4443_interop/pub-rust.log"
         },
@@ -1276,7 +1275,7 @@
           "status": "FAIL",
           "pub_version": "moq-transport-22",
           "sub_version": "moq-transport-22",
-          "reason": "no SUBSCRIBE_OK for catalog.json: subscribe error: id=2 broadcast=smoke-rust-4520-16143.hang track=catalog.json error=SUBSCRIBE error: not_supported (code=3) ",
+          "reason": "no SUBSCRIBE_OK for catalog.json: subscribe error: id=2 broadcast=smoke-rust-4333-21023.hang track=catalog.json error=SUBSCRIBE error: not_supported (code=3) ",
           "sub_log": "https_interop-k7m2-prestage.ove.us-phoenix-1.oci.oraclecloud.com_4443_interop/rust-js-bun.log",
           "pub_log": "https_interop-k7m2-prestage.ove.us-phoenix-1.oci.oraclecloud.com_4443_interop/pub-rust.log"
         },
@@ -1292,7 +1291,7 @@
           "status": "FAIL",
           "pub_version": "moq-transport-22",
           "sub_version": "moq-transport-22",
-          "reason": "no SUBSCRIBE_OK for catalog.json: subscribe error: id=2 broadcast=smoke-js-web-4520-20855.hang track=catalog.json error=SUBSCRIBE error: not_supported (code=3) ",
+          "reason": "no SUBSCRIBE_OK for catalog.json: subscribe error: id=2 broadcast=smoke-js-web-4333-25658.hang track=catalog.json error=SUBSCRIBE error: not_supported (code=3) ",
           "sub_log": "https_interop-k7m2-prestage.ove.us-phoenix-1.oci.oraclecloud.com_4443_interop/js-web-js-web.log",
           "pub_log": "https_interop-k7m2-prestage.ove.us-phoenix-1.oci.oraclecloud.com_4443_interop/pub-js-web.log"
         },
@@ -1300,7 +1299,7 @@
           "status": "FAIL",
           "pub_version": "moq-transport-22",
           "sub_version": "moq-transport-22",
-          "reason": "no SUBSCRIBE_OK for catalog.json: subscribe error: id=2 broadcast=smoke-js-web-4520-20855.hang track=catalog.json error=SUBSCRIBE error: not_supported (code=3) ",
+          "reason": "no SUBSCRIBE_OK for catalog.json: subscribe error: id=2 broadcast=smoke-js-web-4333-25658.hang track=catalog.json error=SUBSCRIBE error: not_supported (code=3) ",
           "sub_log": "https_interop-k7m2-prestage.ove.us-phoenix-1.oci.oraclecloud.com_4443_interop/js-web-js-bun.log",
           "pub_log": "https_interop-k7m2-prestage.ove.us-phoenix-1.oci.oraclecloud.com_4443_interop/pub-js-web.log"
         }
