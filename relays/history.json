@@ -1,7 +1,7 @@
 [
   {
-    "generated": "2026-12-13T00:14:02Z",
-    "run_url": "https://github.com/barafael/moq/actions/runs/49042690893",
+    "generated": "2026-12-13T23:58:39Z",
+    "run_url": "https://github.com/barafael/moq/actions/runs/49179960109",
     "endpoints": {
       "moqt://aiomoqt-relay.marzresearch.net:4443": {
         "ok": true,
@@ -54,7 +54,7 @@
       "moqt://cdn.moq.dev:443/anon": {
         "ok": true,
         "versions": [
-          "moq-lite-06"
+          "moq-lite-07"
         ],
         "passed": 1,
         "total": 1
@@ -62,15 +62,15 @@
       "https://cdn.moq.dev/anon": {
         "ok": false,
         "versions": [
-          "moq-lite-06"
+          "moq-lite-07"
         ],
-        "passed": 4,
+        "passed": 2,
         "total": 6
       },
       "wss://cdn.moq.dev/anon": {
         "ok": true,
         "versions": [
-          "moq-lite-06"
+          "moq-lite-07"
         ],
         "passed": 1,
         "total": 1
@@ -100,7 +100,7 @@
         "versions": [
           "moq-transport-18"
         ],
-        "passed": 3,
+        "passed": 2,
         "total": 6
       },
       "moqt://moq-ng.cloudflare.mediaoverquic.com:443": {
@@ -156,7 +156,7 @@
         "versions": [
           "moq-transport-18"
         ],
-        "passed": 4,
+        "passed": 3,
         "total": 6
       },
       "moqt://moqx-main.ci.openmoq.org:4433": {

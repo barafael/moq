@@ -5,54 +5,52 @@
 [page] https://us-west-2.relay.quicr.org:33437 negotiated ALPN: moqt-18
 [page] peer SETUP options: vars=[] bytes=[0xf1:22B]
 [page] subscribe_namespace written: requestId=0
-[page] announced: broadcast=smoke-rust-4333-15624.hang active=true
-[page] subscribe start: id=2 broadcast=smoke-rust-4333-15624.hang track=catalog.json
-[page] subscribe written: id=2 broadcast=smoke-rust-4333-15624.hang track=catalog.json
-[page] subscribe ok: id=2 broadcast=smoke-rust-4333-15624.hang track=catalog.json
-[page] joining fetch: id=4 group=10327
-[page] received catalog hang smoke-rust-4333-15624.hang {video: Object, sync: Object}
-[page] subscribe start: id=6 broadcast=smoke-rust-4333-15624.hang track=0.avc3
-[page] join head: group=10327 objects=1
-[page] subscribe written: id=6 broadcast=smoke-rust-4333-15624.hang track=0.avc3
-[page] subscribe ok: id=6 broadcast=smoke-rust-4333-15624.hang track=0.avc3
-[page] joining fetch: id=8 group=64426
-[page] a gap in the head cannot be stitched, joining at the next whole group
-[page] dropping a group with no head: alias=13449840469368912913 group=64426 start=697194
-[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 31754
-[page] received catalog hang smoke-rust-4333-15624.hang {video: Object, sync: Object}
-[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 31815
-[page] received catalog hang smoke-rust-4333-15624.hang {video: Object, sync: Object}
-[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 31732
-[page] received catalog hang smoke-rust-4333-15624.hang {video: Object, sync: Object}
-[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 31687
-[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 31777
-[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 31721
-[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 31843
-[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 31737
-[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 31691
-[page] received catalog hang smoke-rust-4333-15624.hang {video: Object, sync: Object}
-[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 33371
-[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 33358
-[page] received catalog hang smoke-rust-4333-15624.hang {video: Object, sync: Object}
-[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 33145
-[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 33431
-[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 33367
+[page] announced: broadcast=smoke-rust-4625-30982.hang active=true
+[page] subscribe start: id=2 broadcast=smoke-rust-4625-30982.hang track=catalog.json
+[page] subscribe written: id=2 broadcast=smoke-rust-4625-30982.hang track=catalog.json
+[page] subscribe ok: id=2 broadcast=smoke-rust-4625-30982.hang track=catalog.json
+[page] joining fetch: id=4 group=10342
+[page] received catalog hang smoke-rust-4625-30982.hang {video: Object, sync: Object}
+[page] subscribe start: id=6 broadcast=smoke-rust-4625-30982.hang track=0.avc3
+[page] join head: group=10342 objects=1
+[page] subscribe written: id=6 broadcast=smoke-rust-4625-30982.hang track=0.avc3
+[page] subscribe ok: id=6 broadcast=smoke-rust-4625-30982.hang track=0.avc3
+[page] joining fetch: id=8 group=63255
+[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 31774
+[page] the head answered group 1015549, not 63255, joining at the next whole group
+[page] dropping a group with no head: alias=1449982865520706680 group=63255 start=952294
+[page] received catalog hang smoke-rust-4625-30982.hang {video: Object, sync: Object}
+[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 31857
+[page] received catalog hang smoke-rust-4625-30982.hang {video: Object, sync: Object}
+[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 31840
+[page] received catalog hang smoke-rust-4625-30982.hang {video: Object, sync: Object}
+[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 31763
+[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 31753
+[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 31646
+[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 31837
+[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 31485
+[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 31740
+[page] received catalog hang smoke-rust-4625-30982.hang {video: Object, sync: Object}
+[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 33294
+[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 33302
+[page] received catalog hang smoke-rust-4625-30982.hang {video: Object, sync: Object}
+[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 33364
+[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 33344
+[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 33261
+[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 33360
+[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 33470
+[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 33109
 [page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 33362
-[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 33204
-[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 33425
-[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 33384
-[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 33409
-[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 33523
-[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 33127
-[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 33368
-[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 33365
-[page] received catalog hang smoke-rust-4333-15624.hang {video: Object, sync: Object}
-[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 33379
-[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 33378
-[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 33161
-[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 33366
-[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 33542
-[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 33406
-[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 33211
-[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 33338
-decoded 0 frames from smoke-rust-4333-15624.hang (vite)
+[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 33521
+[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 33073
+[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 33197
+[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 33585
+[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 33305
+[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 33467
+[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 33289
+[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 33490
+[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 33395
+[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 33224
+[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 33678
+[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 33308
+decoded 0 frames from smoke-rust-4625-30982.hang (vite)
