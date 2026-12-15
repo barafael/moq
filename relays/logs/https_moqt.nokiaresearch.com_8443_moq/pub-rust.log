@@ -1,16 +1,16 @@
-[2m2026-12-13T23:48:10.334019Z[0m [32m INFO[0m [2mmoq_relay::cluster[0m[2m:[0m cluster initialized [3mhop_id[0m[2m=[0m547076130792062
-[2m2026-12-13T23:48:10.337670Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP receive buffer is smaller than requested; raise `net.core.rmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m1048576
-[2m2026-12-13T23:48:10.337691Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP send buffer is smaller than requested; raise `net.core.wmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m4194304
-[2m2026-12-13T23:48:10.337934Z[0m [32m INFO[0m [2mmoq_relay::cluster[0m[2m:[0m no cluster peers configured; running standalone
-[2m2026-12-13T23:48:10.338013Z[0m [32m INFO[0m [2mmoq[0m[2m:[0m publisher identity [3midentity[0m[2m=[0m439fe0eed87c7b21c4b5ba707350c334
-[2m2026-12-13T23:48:10.340275Z[0m [32m INFO[0m [2mmoq_net::reconnect[0m[2m:[0m connecting [3mpeer[0m[2m=[0mhttps://moqt.nokiaresearch.com:8443
-[2m2026-12-13T23:48:10.739663Z[0m [33m WARN[0m [2mmoq_tokio::client[0m[2m:[0m QUIC connection failed [3merr[0m[2m=[0mhandshake failed: http status: 500: http status: 500
-[2m2026-12-13T23:48:10.739716Z[0m [31mERROR[0m [2mmoq_tokio::connection[0m[2m:[0m connection loop exited [3merr[0m[2m=[0mhandshake failed: http status: 500: http status: 500
+[2m2026-12-15T04:57:52.548023Z[0m [32m INFO[0m [2mmoq_relay::cluster[0m[2m:[0m cluster initialized [3mhop_id[0m[2m=[0m7759130908442317
+[2m2026-12-15T04:57:52.554182Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP receive buffer is smaller than requested; raise `net.core.rmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m1048576
+[2m2026-12-15T04:57:52.554213Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP send buffer is smaller than requested; raise `net.core.wmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m4194304
+[2m2026-12-15T04:57:52.554470Z[0m [32m INFO[0m [2mmoq_relay::cluster[0m[2m:[0m no cluster peers configured; running standalone
+[2m2026-12-15T04:57:52.554579Z[0m [32m INFO[0m [2mmoq_net::reconnect[0m[2m:[0m connecting [3mpeer[0m[2m=[0mhttps://moqt.nokiaresearch.com:8443
+[2m2026-12-15T04:57:52.555529Z[0m [32m INFO[0m [2mmoq[0m[2m:[0m publisher identity [3midentity[0m[2m=[0m71724dc3ef8e89a1bbeb546589054c9c
+[2m2026-12-15T04:57:53.081301Z[0m [33m WARN[0m [2mmoq_tokio::client[0m[2m:[0m QUIC connection failed [3merr[0m[2m=[0mhandshake failed: http status: 500: http status: 500
+[2m2026-12-15T04:57:53.081360Z[0m [31mERROR[0m [2mmoq_tokio::connection[0m[2m:[0m connection loop exited [3merr[0m[2m=[0mhandshake failed: http status: 500: http status: 500
 Error: handshake failed: http status: 500: http status: 500
-[vost#0:0/libx264 @ 0x61c096ed9580] Error submitting a packet to the muxer: Broken pipe
+[vost#0:0/libx264 @ 0x5d16a7384580] Error submitting a packet to the muxer: Broken pipe
     Last message repeated 1 times
-[out#0/h264 @ 0x61c096ed9180] Error muxing a packet
-[out#0/h264 @ 0x61c096ed9180] Task finished with error code: -32 (Broken pipe)
-[out#0/h264 @ 0x61c096ed9180] Terminating thread with return code -32 (Broken pipe)
-[out#0/h264 @ 0x61c096ed9180] Error writing trailer: Broken pipe
-[out#0/h264 @ 0x61c096ed9180] Error closing file: Broken pipe
+[out#0/h264 @ 0x5d16a7384180] Error muxing a packet
+[out#0/h264 @ 0x5d16a7384180] Task finished with error code: -32 (Broken pipe)
+[out#0/h264 @ 0x5d16a7384180] Terminating thread with return code -32 (Broken pipe)
+[out#0/h264 @ 0x5d16a7384180] Error writing trailer: Broken pipe
+[out#0/h264 @ 0x5d16a7384180] Error closing file: Broken pipe
