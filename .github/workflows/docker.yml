@@ -1,13 +1,6 @@
 name: Docker
 
 on:
-  push:
-    tags:
-      - 'moq-relay-v*'
-      - 'moq-cli-v*'
-  # Dry-run: build the image, push nothing. Nightly calls this so a broken
-  # Dockerfile surfaces before the tag is cut. Off a tag there is no package to
-  # derive, so the caller names one.
   workflow_call:
     inputs:
       package:
@@ -21,7 +14,6 @@ on:
         required: true
         type: string
         default: moq-relay
-
 env:
   REGISTRY: docker.io/moqdev
 

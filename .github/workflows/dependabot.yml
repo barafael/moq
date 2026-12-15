@@ -14,8 +14,7 @@ name: Dependabot
 permissions: {}
 
 on:
-  pull_request_target: # zizmor: ignore[dangerous-triggers] justified above.
-    types: [opened, reopened, synchronize]
+  workflow_dispatch:
 
 jobs:
   request-landing:

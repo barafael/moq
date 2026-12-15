@@ -4,11 +4,6 @@ name: Release Cpp
 # target to a cpp-v<version> GitHub release. The vcpkg and Conan packages fetch these.
 
 on:
-  push:
-    tags:
-      - "cpp-v*"
-  # Dry-run: build everything, publish nothing. Nightly calls every release
-  # workflow this way so a broken build surfaces before the tag is cut.
   workflow_call:
     inputs:
       reuse-native:
@@ -21,7 +16,6 @@ on:
         description: "Validate the same-revision shared default-feature input on all four hosts"
         type: boolean
         default: false
-
 permissions:
   contents: read
 

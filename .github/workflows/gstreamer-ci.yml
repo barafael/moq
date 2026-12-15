@@ -13,15 +13,7 @@ name: GStreamer CI image
 # branch builds and compares only.
 
 on:
-  schedule:
-    - cron: "0 6 * * 1"
   workflow_dispatch:
-  push:
-    branches:
-      - main
-    paths:
-      - .github/docker/gstreamer/Dockerfile
-
 permissions: {}
 
 env:

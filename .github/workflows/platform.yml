@@ -6,23 +6,6 @@ permissions:
   contents: read
 
 on:
-  push:
-    branches: [release]
-    paths:
-      - "rs/**"
-      - "c/**"
-      - "cpp/**"
-      - "swift/**"
-      - "infra/moq-sh/**"
-      - "sh/**"
-      - "doc/lib/**"
-      - ".cargo/**"
-      - "Cargo.toml"
-      - "Cargo.lock"
-      - "rust-toolchain.toml"
-      - "justfile"
-      - "**/justfile"
-      - ".github/**"
   workflow_call:
     inputs:
       benchmarks:
@@ -35,7 +18,6 @@ on:
         description: Smoke-run the Swift binding benchmark runner
         type: boolean
         default: false
-
 concurrency:
   group: platform-${{ github.event_name }}-${{ github.event.pull_request.number || github.ref }}
   cancel-in-progress: ${{ github.event_name != 'push' }}

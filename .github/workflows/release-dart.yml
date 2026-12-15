@@ -5,13 +5,7 @@ name: Release Dart
 # release gate used by registries that accept branch identities.
 
 on:
-  push:
-    tags:
-      - "moq-dart-v*"
-  # Dry-run: check the source package, publish nothing. Only a tag push
-  # publishes, so nightly.yml calls this on main in place of main PRs.
   workflow_call:
-
 permissions:
   contents: read
 

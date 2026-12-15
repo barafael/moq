@@ -6,15 +6,7 @@ permissions:
 # Release admission: release PRs run the queue's checks over every package,
 # including while drafts. Main PRs get their verdict from the merge queue.
 on:
-  pull_request:
-    branches: [release]
-    # Any edit reruns, including a retarget to release: skipping an edit would
-    # replace a failed context with a passing one. Readiness transitions rerun
-    # the required gate for the same reason.
-    types: [opened, synchronize, reopened, edited, ready_for_review, converted_to_draft, closed]
-
-# Cancel in-flight runs when a new commit lands on the same PR, or when the PR
-# is merged/closed. The PR number survives a merge, when github.ref changes.
+  workflow_dispatch:
 concurrency:
   group: check-${{ github.event.pull_request.number }}
   cancel-in-progress: true

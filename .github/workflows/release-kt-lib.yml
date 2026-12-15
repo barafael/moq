@@ -24,31 +24,13 @@ name: Release Kotlin lib
 # `release` once its bindings are on Maven Central.
 
 on:
-  push:
-    branches:
-      - release
-    paths:
-      - "kt/moq/**"
-      - "kt/gradle.properties"
-      - "kt/build.gradle.kts"
-      - "kt/settings.gradle.kts"
-      - ".github/workflows/release-kt-lib.yml"
-      - "sh/gh/release.sh"
-  # Manual trigger so a wrapper bump can be published once the bindings it
-  # depends on land on Maven Central (the guard below skips otherwise). Only a
-  # dispatch on `release` publishes.
   workflow_dispatch:
-  # A called run inherits its caller's event, which can be a dispatch on
-  # `release`, so the caller says it is a dry-run rather than the event.
-  # release-kt-ffi.yml's call after it publishes on a `moq-ffi-v*` tag is the
-  # only non-dry call.
   workflow_call:
     inputs:
       dry-run:
         description: "Publish to Maven Local and check the POMs, as a PR does"
         type: boolean
         default: true
-
 permissions:
   contents: read
 

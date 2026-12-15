@@ -15,10 +15,7 @@ name: Release Kotlin
 # tags but not `main`, where a scheduled run executes.
 
 on:
-  schedule:
-    - cron: "0 12 1 * *"
   workflow_dispatch:
-
 permissions:
   contents: read
 

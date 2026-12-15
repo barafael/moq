@@ -13,22 +13,11 @@ name: Release Py
 # workflow run so the required generated API already exists on PyPI.
 
 on:
-  push:
-    branches:
-      - release
-    paths:
-      - "py/moq-rs/**"
-      - ".github/workflows/release-py.yml"
-      - "sh/gh/release.sh"
-  # Retry a wrapper publish after its FFI reaches PyPI. Only release is admitted.
   workflow_dispatch:
-  # Publishes only a protected release tag at the run's commit; see
-  # "Require a release tag at the run's commit".
   workflow_run: # zizmor: ignore[dangerous-triggers]
     workflows: ["Release Py FFI"]
     types:
       - completed
-
 permissions:
   contents: read
 

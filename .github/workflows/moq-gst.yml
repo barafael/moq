@@ -1,14 +1,8 @@
 name: moq-gst
 
 on:
-  push:
-    tags:
-      - "moq-gst-v*"
-  # Dry-run: build everything, publish nothing. Nightly calls every release
-  # workflow this way so a broken build surfaces before the tag is cut.
   workflow_call:
   workflow_dispatch:
-
 permissions:
   contents: read
   # Pulls the pinned GStreamer CI image, which may be private.

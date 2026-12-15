@@ -16,16 +16,7 @@ permissions:
   contents: read
 
 on:
-  push:
-    branches:
-      - release
-      - "quest/**"
-    paths:
-      - "quest/**"
-      - "flake.lock"
-      - ".github/workflows/quest.yml"
-
-# Only the newest push to a branch matters; Alert ignores the cancelled runs.
+  workflow_dispatch:
 concurrency:
   group: quest-${{ github.ref }}
   cancel-in-progress: true

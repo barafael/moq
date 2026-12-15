@@ -8,13 +8,7 @@ name: Release Nix
 # deploy from. A tag ruleset limits who can create them; see infra/README.md.
 
 on:
-  push:
-    tags:
-      - 'moq-relay-v*'
-      - 'moq-cli-v*'
-      - 'libmoq-v*'
-      - 'moq-gst-v*'
-
+  workflow_dispatch:
 jobs:
   # Build and push only the package the tag names. The tag prefix
   # (e.g. moq-relay) is the flake attribute, except moq-cli ships as moq.

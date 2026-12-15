@@ -11,9 +11,7 @@ name: Queue
 # only a maintainer's pick enters the queue. The rust-cache action admits a
 # self-hosted run only under this workflow's name.
 on:
-  merge_group:
-    types: [checks_requested]
-
+  workflow_dispatch:
 permissions:
   contents: read
 

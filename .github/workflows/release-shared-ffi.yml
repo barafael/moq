@@ -3,11 +3,7 @@ name: Release FFI
 # Default-feature libraries are identical across Go, Kotlin, Swift and Dart: build
 # each target once, then preserve each package's own artifacts and publishers.
 on:
-  push:
-    tags:
-      - "moq-ffi-v*"
   workflow_call:
-
 permissions:
   contents: read
 

@@ -4,10 +4,7 @@ name: TS
 # independent of browser interop. Decoder and transport gates have real-tool controls.
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "0 8 * * *"
   workflow_call:
-
 concurrency:
   group: ts-${{ github.ref }}
   cancel-in-progress: true

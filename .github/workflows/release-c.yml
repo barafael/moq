@@ -4,11 +4,6 @@ name: Release C
 # c-v<version> GitHub release. The hand-written rs/libmoq crate publishes under libmoq-v* tags.
 
 on:
-  push:
-    tags:
-      - "c-v*"
-  # Dry-run: build everything, publish nothing. Nightly calls every release
-  # workflow this way so a broken build surfaces before the tag is cut.
   workflow_call:
     inputs:
       reuse-native:
@@ -16,7 +11,6 @@ on:
         type: boolean
         default: false
   workflow_dispatch:
-
 permissions:
   contents: read
 

@@ -46,27 +46,7 @@ permissions:
   contents: read
 
 on:
-  push:
-    branches: [release]
-    paths:
-      - "rs/**"
-      - "cpp/obs/**"
-      - "cpp/moq/**"
-      - "doc/lib/c/**"
-      - "doc/lib/samples.sh"
-      - ".cargo/**"
-      - "Cargo.toml"
-      - "Cargo.lock"
-      - "rust-toolchain.toml"
-      - "flake.nix"
-      - "flake.lock"
-      - ".github/workflows/obs.yml"
-  # Release PRs, through release-gate.yml.
   workflow_call:
-
-# Keyed and cancelled like platform.yml: a release PR's run must not cancel a
-# push run, and `release` can merge faster than a push run finishes, so pushes
-# queue rather than cancel.
 concurrency:
   group: obs-${{ github.event_name }}-${{ github.event.pull_request.number || github.ref }}
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}

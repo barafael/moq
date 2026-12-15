@@ -13,28 +13,12 @@ name: Release Swift Lib
 # required generated API already exists on the mirror.
 
 on:
-  push:
-    branches:
-      - release
-    paths:
-      - "swift/VERSION"
-      - "swift/Package.swift.template"
-      - "swift/Sources/Moq/**"
-      - "swift/Tests/**"
-      - "sh/swift/package.sh"
-      - "sh/swift/publish.sh"
-      - "sh/swift/verify.sh"
-      - ".github/workflows/release-swift-lib.yml"
-      - "sh/gh/release.sh"
   workflow_call:
   workflow_dispatch:
-  # Publishes only a protected release tag at the run's commit; see
-  # "Require a release tag at the run's commit".
   workflow_run: # zizmor: ignore[dangerous-triggers]
     workflows: ["Release FFI"]
     types:
       - completed
-
 permissions:
   contents: read
 

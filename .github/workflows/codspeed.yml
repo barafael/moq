@@ -5,20 +5,12 @@ name: Instructions
 # and bisects a regression to its landing; nothing gates on them, and Nightly's
 # paired timing still measures every bench. See bench/README.md.
 on:
-  schedule:
-    - cron: "0 7 * * *"
-  # Kixel Quest bisects a regression by dispatching this workflow on a
-  # `kixel-bisect/<run>/<commit>` branch of its own, naming the suspect
-  # benchmarks so each step builds and counts only those.
   workflow_dispatch:
     inputs:
       benchmarks:
         description: "Benchmark names to count, one per line (the form takes one; pass several with `gh workflow run -f` or the API); empty counts every one."
         required: false
         default: ""
-
-# Keyed on the ref, so a bisect step never waits behind or cancels `main`, and
-# each bisect's steps run on branches of their own.
 concurrency:
   group: instructions-${{ github.ref }}
   cancel-in-progress: false

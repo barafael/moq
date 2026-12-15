@@ -10,26 +10,7 @@ concurrency:
   cancel-in-progress: false
 
 on:
-  push:
-    branches:
-      - release
-    # A run costs the better part of an hour and they serialize on the
-    # concurrency group above, so a push that can't change a crate's version
-    # or its API shouldn't queue one.
-    paths:
-      - "rs/**"
-      - "justfile"
-      - "Cargo.toml"
-      - "Cargo.lock"
-      - "rust-toolchain.toml"
-      - "flake.nix"
-      - "flake.lock"
-      - ".release-plz.toml"
-      - ".github/workflows/release-rs.yml"
-  # Releasing by hand, e.g. after a skipped push. Dispatch it
-  # on `release`; the job refuses any other ref.
   workflow_dispatch:
-
 jobs:
   release:
     name: Plz

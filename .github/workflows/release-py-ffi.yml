@@ -7,14 +7,8 @@ name: Release Py FFI
 # crate. The ergonomic `moq-rs` wrapper is released separately (release-py.yml).
 
 on:
-  push:
-    tags:
-      - "moq-ffi-v*"
-  # Dry-run: build everything, publish nothing. Nightly calls every release
-  # workflow this way so a broken build surfaces before the tag is cut.
   workflow_call:
   workflow_dispatch:
-
 permissions:
   contents: read
 

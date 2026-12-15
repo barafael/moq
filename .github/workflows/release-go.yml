@@ -24,16 +24,10 @@ name: Release Go
 # matches the mirror, so unchanged content never mints an empty patch release.
 
 on:
-  push:
-    branches:
-      - release
-  # Publishes only a protected release tag at the run's commit; see
-  # "Require a release tag at the run's commit".
   workflow_run: # zizmor: ignore[dangerous-triggers]
     workflows: ["Release FFI"]
     types:
       - completed
-
 permissions:
   contents: read
 

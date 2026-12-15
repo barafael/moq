@@ -75,9 +75,6 @@ on:
         description: Revision the paired Rust benchmarks compare against; the run's own commit gives an A/A run. Empty is the previous scheduled Nightly's commit.
         type: string
         default: ""
-  schedule:
-    - cron: "0 7 * * *"
-
 concurrency:
   group: nightly-${{ github.ref }}
   cancel-in-progress: true

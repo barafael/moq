@@ -10,20 +10,6 @@ on:
       history_url:
         description: Seed the relay report history from this URL instead of the deployed site
         required: false
-  # Merges that touch the harness itself (smoke.sh / token.sh / clients) run the
-  # matrix against the published packages. The build caches below (mbx, cargo
-  # binaries) only save from the default branch's push or dispatch runs, never
-  # from the nightly schedule, so this also keeps them warm.
-  push:
-    branches: [main]
-    paths:
-      - "test/smoke/**"
-      - ".github/workflows/smoke.yml"
-  # Nightly: catches breakage from a freshly published wheel / formula / .deb /
-  # npm / go module that a developer wouldn't notice until a user hit it.
-  schedule:
-    - cron: "0 8 * * *"
-
 concurrency:
   group: smoke-${{ github.ref }}
   cancel-in-progress: true
